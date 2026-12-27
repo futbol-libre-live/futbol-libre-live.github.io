@@ -32,12 +32,17 @@ jobs:
       - name: Prerender static HTML, SportsEvent JSON-LD, and sitemap
         run: python3 scripts/prerender_seo.py
 
+      - name: Run technical SEO audit
+        run: |
+          pip install --quiet beautifulsoup4
+          python3 scripts/seo_audit.py
+
       - name: Commit updated fixtures & health snapshot if changed
         run: |
           if [ -n "$(git status --porcelain data/ index.html sitemap.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add data/football.db data/matches.json data/health.json index.html sitemap.xml
+            git add data/football.db data/matches.json data/health.json data/seo-report.json index.html sitemap.xml
             git commit -m "chore(data): automated fixtures sync & SEO prerender [skip ci]"
             git push origin main
           else
