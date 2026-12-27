@@ -1,0 +1,43 @@
+name: Validate Schedule & Data Files
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Every Monday 06:00 UTC
+  push:
+    branches: ["main"]
+    paths:
+      - "data/matches.json"
+      - "sitemap.xml"
+      - "openapi.json"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate JSON, XML, and schedule freshness
+        run: |
+          python3 - <<'EOF'
+          import json, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+
+          for jf in ("data/matches.json", "openapi.json", ".well-known/api-catalog.json", "manifest.webmanifest"):
+              with open(jf, encoding="utf-8") as f:
+                  json.load(f)
+              print(f"OK JSON: {jf}")
+
+          ET.parse("sitemap.xml")
+          print("OK XML: sitemap.xml")
+
+          with open("data/matches.json", encoding="utf-8") as f:
+              data = json.load(f)
+          now = datetime.now(timezone.utc)
+          upcoming = [m for m in data["matches"] if datetime.fromisoformat(m["kickoffUtc"].replace("Z", "+00:00")) > now]
+          print(f"Total matches: {len(data['matches'])} | Upcoming: {len(upcoming)}")
+          if not upcoming:
+              print("::warning::All matches in data/matches.json are in the past. Please update the schedule.")
+          EOF
