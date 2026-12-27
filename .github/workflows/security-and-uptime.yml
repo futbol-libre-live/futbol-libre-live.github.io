@@ -54,7 +54,17 @@ jobs:
           EOF
 
       - name: Verify SQLite online backup & restore integrity
-        run: python3 scripts/backup_and_verify.py
+        env:
+          BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: python3 scripts/backup_and_verify.py --keep 5
+
+      - name: Upload backup artifact (30-day off-site retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: sqlite-backup-${{ github.run_id }}
+          path: .cache/backups/football-*
+          retention-days: 30
+          if-no-files-found: error
 
   uptime_check:
     runs-on: ubuntu-latest
