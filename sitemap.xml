@@ -1,64 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://futbol-libre-live.github.io/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/espn/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/tudn/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/fox-sports-mexico/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/dazn/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/fifa-plus/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/uefa-tv/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/claro-sports/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://futbol-libre-live.github.io/canales/vix/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/og-image.png</image:loc>
+      <image:title>Fútbol Libre en Vivo — Agenda de partidos y canales oficiales</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/espn.jpg</image:loc>
+      <image:title>ESPN México y LATAM — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/tudn.jpg</image:loc>
+      <image:title>TUDN — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/fox-sports-mexico.jpg</image:loc>
+      <image:title>FOX Sports México — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/dazn.jpg</image:loc>
+      <image:title>DAZN — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/fifa-plus.jpg</image:loc>
+      <image:title>FIFA+ en DAZN — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/uefa-tv.jpg</image:loc>
+      <image:title>UEFA.tv — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/claro-sports.jpg</image:loc>
+      <image:title>Claro Sports — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/vix.jpg</image:loc>
+      <image:title>ViX Deportes — Guía oficial en Fútbol Libre</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://futbol-libre-live.github.io/deportes/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/espn/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/espn.jpg</image:loc>
+      <image:title>ESPN México y LATAM — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/tudn/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/tudn.jpg</image:loc>
+      <image:title>TUDN — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/fox-sports-mexico/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/fox-sports-mexico.jpg</image:loc>
+      <image:title>FOX Sports México — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/dazn/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/dazn.jpg</image:loc>
+      <image:title>DAZN — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/fifa-plus/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/fifa-plus.jpg</image:loc>
+      <image:title>FIFA+ en DAZN — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/uefa-tv/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/uefa-tv.jpg</image:loc>
+      <image:title>UEFA.tv — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/claro-sports/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/claro-sports.jpg</image:loc>
+      <image:title>Claro Sports — Guía oficial de canal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://futbol-libre-live.github.io/canales/vix/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://futbol-libre-live.github.io/assets/images/canales/vix.jpg</image:loc>
+      <image:title>ViX Deportes — Guía oficial de canal</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://futbol-libre-live.github.io/nosotros/</loc>

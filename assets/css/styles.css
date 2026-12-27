@@ -772,6 +772,17 @@ select {
   color: var(--green-dark);
 }
 
+.channel-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-soft);
+  background: var(--surface-alt);
+}
+
 .channel-mark.c-espn { color: #b91c1c; }
 .channel-mark.c-tudn { color: #0e6b3c; }
 .channel-mark.c-fox { color: #163a63; }
