@@ -1,15 +1,27 @@
 {
-  "checkedAt": "2026-12-27T18:11:12Z",
+  "checkedAt": "2026-12-27T22:34:18Z",
   "lastSyncStatus": "skipped_no_key",
   "totalFixtures": 13,
-  "upcomingFixtures": 12,
+  "upcomingFixtures": 10,
   "overriddenFixtures": 0,
   "duplicateGroups": [],
   "missingRequiredFields": [],
   "outdatedUnsettledFixtures": [
-    "pl-2026-mw17-cov-che"
+    "pl-2026-mw17-cov-che",
+    "pl-2026-mw17-mun-nfo",
+    "pl-2026-mw17-cry-ars"
   ],
   "recentSyncRuns": [
+    {
+      "provider": "api-football",
+      "started_at": "2026-12-27T22:34:18Z",
+      "finished_at": "2026-12-27T22:34:18Z",
+      "status": "skipped_no_key",
+      "requests_used": 0,
+      "fixtures_upserted": 0,
+      "fixtures_changed": 0,
+      "error_message": null
+    },
     {
       "provider": "api-football",
       "started_at": "2026-12-27T18:11:12Z",
