@@ -1,37 +1,459 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fútbol Libre en Vivo: Agenda de Partidos y Canales de Fútbol</title>
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://futbol-libre-live.github.io/">
-<meta name="description" content="Consulta la agenda de fútbol de hoy, horarios de los partidos, ligas y canales oficiales. Encuentra dónde seguir el fútbol en vivo.">
-<meta property="og:type" content="website"><meta property="og:title" content="Fútbol Libre en Vivo | Agenda de fútbol"><meta property="og:description" content="Horarios de partidos y canales oficiales en un solo lugar."><meta property="og:url" content="https://futbol-libre-live.github.io/"><meta property="og:locale" content="es_MX"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#126942">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Fútbol Libre en Vivo","url":"https://futbol-libre-live.github.io/","inLanguage":"es","description":"Guía independiente de partidos, horarios y canales oficiales de fútbol."}</script>
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<style>
-:root{--green:#087944;--deep:#064b2e;--mint:#e9f7ee;--ink:#14291d;--muted:#617269;--line:#dfe8df;--bg:#f6f9f6}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg)}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #5bb87c;outline-offset:3px}.wrap{max-width:1120px;margin:auto;padding:0 24px}.top{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{display:flex;gap:10px;align-items:center;font-size:22px;font-weight:900;letter-spacing:-.7px}.logo svg{flex:none}.logo em{color:var(--green);font-style:normal}.links{display:flex;align-items:center;gap:29px;font-weight:650;font-size:14px}.links a:hover{color:var(--green)}.pill{padding:6px 11px;background:var(--mint);color:var(--deep);font-size:12px;border-radius:50px;font-weight:750}.hero{background:linear-gradient(105deg,#f4fbf5 0%,#e5f6e9 100%);border-bottom:1px solid #d7eadc;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.45fr .65fr;align-items:center;gap:36px;padding:60px 0 48px}.eyebrow{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px;color:var(--green)}.dot{height:9px;width:9px;background:#239b55;border-radius:100%;box-shadow:0 0 0 4px #d2ebdb}h1{font-size:clamp(37px,5.4vw,64px);line-height:1.07;letter-spacing:-2.6px;margin:15px 0 19px;max-width:760px}h1 span{color:var(--green)}.hero p{max-width:630px;color:#4b6554;font-size:17px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{padding:12px 19px;border-radius:8px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:white;border:1px solid var(--green);cursor:pointer}.btn:hover{background:var(--deep);text-decoration:none}.btn.alt{background:white;color:var(--green);border-color:#afceba}.btn.alt:hover{background:var(--mint)}.pitch{border-radius:20px;min-height:215px;position:relative;display:grid;place-items:center;isolation:isolate;background:repeating-linear-gradient(90deg,#16864a 0 42px,#128047 42px 84px);box-shadow:0 18px 34px #174c2720;overflow:hidden;transform:rotate(-2deg)}.pitch:before{content:"";position:absolute;inset:17px;border:2px solid #d8f5de91;border-radius:5px}.pitch:after{content:"";position:absolute;top:17px;bottom:17px;width:2px;background:#d8f5de91;z-index:-1}.center-circle{position:absolute;border:2px solid #d8f5de90;width:85px;height:85px;border-radius:50%;z-index:-1}.pitch .ball{font-size:85px;filter:drop-shadow(0 9px 8px #00391955);transform:rotate(2deg)}.badge{position:absolute;bottom:27px;right:27px;background:white;border-radius:8px;padding:7px 12px;color:var(--green);font-size:12px;font-weight:850}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:22px 0 33px}.quick a{background:white;border:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:15px;border-radius:12px}.icon{display:grid;place-items:center;background:var(--mint);border-radius:9px;min-width:42px;height:42px;font-size:21px}.quick strong{display:block}.quick small{display:block;color:var(--muted)}.section{padding:24px 0 36px;scroll-margin-top:80px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.section-head h2{font-size:30px;line-height:1.2;margin:6px 0;letter-spacing:-.8px}.section-head p{margin:4px 0;color:var(--muted)}.label{color:var(--green);font-weight:780;font-size:12px;letter-spacing:1px;text-transform:uppercase}.panel{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 24px #123f1e06}.filters{display:flex;align-items:end;gap:12px;padding:18px;border-bottom:1px solid var(--line);flex-wrap:wrap}.field{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:650}.field.grow{flex:1;min-width:190px}input,select{background:#fafcfa;min-height:43px;border:1px solid #d5e3d8;border-radius:7px;padding:9px 12px;color:var(--ink)}.match{display:grid;grid-template-columns:80px 1fr auto;align-items:center;gap:15px;padding:19px;border-bottom:1px solid #edf1ed}.match:last-child{border-bottom:0}.match .time{font-size:22px;font-weight:850;color:var(--deep);font-variant-numeric:tabular-nums}.match small{display:block;color:var(--muted);font-size:12px}.match strong{font-size:16px}.match .detail{background:var(--mint);color:var(--deep);font-size:14px;font-weight:750;border-radius:7px;padding:9px 13px;white-space:nowrap}.match .detail:hover{background:#d4edde;text-decoration:none}.source{color:var(--muted);font-size:12px;padding:12px 19px;background:#f9fcf9;border-top:1px solid var(--line)}.source a{color:var(--green);text-decoration:underline}.empty{padding:25px;color:var(--muted);text-align:center}.channels{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.channel{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:12px;padding:18px;gap:12px}.channel-symbol{height:84px;display:grid;place-items:center;background:linear-gradient(140deg,#eaf7ed,#f7fbf8);border-radius:8px;color:var(--deep);font-weight:900;font-size:25px;letter-spacing:-.5px}.channel h3{font-size:18px;margin:0}.channel p{color:var(--muted);font-size:14px;margin:0;flex:1}.channel a{color:var(--green);font-weight:750;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px}.leagues{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.league{padding:16px;background:white;border:1px solid var(--line);border-radius:10px;font-weight:700}.league small{display:block;font-size:12px;color:var(--muted);font-weight:450}.faq details{padding:15px 18px;border-bottom:1px solid var(--line)}.faq details:last-child{border-bottom:0}.faq summary{cursor:pointer;font-weight:700}.faq p{margin:10px 0;color:var(--muted)}.foot{background:#093c26;color:#e0eee3;padding:25px 0}.footer-flex{display:flex;justify-content:space-between;align-items:flex-start;gap:22px}.foot p{font-size:13px;max-width:660px;line-height:1.6;margin:5px 0}.foot a{text-decoration:underline}.skip{position:absolute;left:-1000px}.skip:focus{left:10px;top:10px;padding:10px;background:#fff;z-index:99}@media(max-width:760px){.wrap{padding:0 15px}.nav{height:auto;padding:13px 0;flex-wrap:wrap;gap:9px}.links{width:100%;gap:18px;overflow:auto;padding:4px 0;white-space:nowrap}.links .pill{display:none}.hero-grid{grid-template-columns:1fr;padding:35px 0;gap:23px}.pitch{min-height:142px;transform:none}.pitch .ball{font-size:63px}h1{letter-spacing:-1.7px}.quick{grid-template-columns:1fr;gap:8px;margin:15px 0 25px}.quick a{padding:10px 12px}.section-head{align-items:flex-start;flex-direction:column}.section-head h2{font-size:26px}.channels{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.channel{padding:12px}.channel-symbol{height:68px;font-size:20px}.leagues{grid-template-columns:repeat(2,1fr)}.match{grid-template-columns:55px 1fr;gap:10px;padding:14px}.match .detail{grid-column:2;justify-self:start;padding:5px 10px}.match .time{font-size:18px}.field.grow{flex:1 0 100%}.field:not(.grow){flex:1}.filters{padding:12px}.footer-flex{display:block}}@media(max-width:375px){.channels{grid-template-columns:1fr}.btn{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fútbol Libre en Vivo: Agenda de Partidos y Canales Oficiales</title>
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://futbol-libre-live.github.io/">
+  <meta name="description" content="Consulta la agenda de fútbol verificada, horarios en tu zona horaria, competiciones y canales oficiales donde ver cada partido legalmente.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fútbol Libre en Vivo | Agenda de Partidos y Canales Oficiales">
+  <meta property="og:description" content="Horarios actualizables de partidos, filtros por fecha y liga, y accesos directos a plataformas deportivas oficiales.">
+  <meta property="og:url" content="https://futbol-libre-live.github.io/">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0e6b3c">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://futbol-libre-live.github.io/#website",
+        "name": "Fútbol Libre",
+        "url": "https://futbol-libre-live.github.io/",
+        "inLanguage": "es",
+        "description": "Guía independiente de partidos, horarios verificados y canales oficiales de fútbol."
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://futbol-libre-live.github.io/#organization",
+        "name": "Fútbol Libre",
+        "url": "https://futbol-libre-live.github.io/",
+        "logo": "https://futbol-libre-live.github.io/favicon.svg"
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://futbol-libre-live.github.io/#webpage",
+        "url": "https://futbol-libre-live.github.io/",
+        "name": "Fútbol Libre en Vivo: Agenda de Partidos y Canales Oficiales",
+        "inLanguage": "es",
+        "isPartOf": { "@id": "https://futbol-libre-live.github.io/#website" },
+        "description": "Agenda de fútbol con horarios locales, ligas y enlaces a plataformas oficiales."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://futbol-libre-live.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Es gratis consultar Fútbol Libre?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Consultar la agenda, los horarios y la guía de canales no requiere cuenta ni pago. Algunos operadores oficiales pueden pedir suscripción o tener restricciones por país."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se calculan los horarios de los partidos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Todos los partidos se guardan en hora universal (UTC) y tu navegador los convierte automáticamente a tu zona horaria local."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Fútbol Libre retransmite partidos en vivo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No retransmitimos señales no autorizadas. Solo mostramos un reproductor integrado cuando el titular permite su incrustación y enlaces directos a las plataformas oficiales en el resto de los casos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Con qué frecuencia se actualiza la agenda?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La programación se mantiene en un archivo de datos separado basado en calendarios oficiales. La fecha de la última verificación siempre aparece al pie de la tabla."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#agenda">Ir a la agenda de partidos</a>
 
-/* Compact match-centre layout */
-:root{--green:#137140;--deep:#0c472a;--mint:#eef7f0;--ink:#202720;--muted:#64706a;--line:#dfe6df;--bg:#f4f6f4}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);line-height:1.5}.wrap{max-width:1180px;padding:0 22px}.top{background:#126942;border:0;box-shadow:0 1px 4px #1438201f}.nav{height:76px;gap:26px}.logo{color:#fff;gap:12px;font-size:22px;font-weight:900;letter-spacing:.2px;line-height:1.02}.logo em{color:#aee2b9}.logo small{display:block;font-size:9px;letter-spacing:1.9px;margin-top:6px;font-weight:700;color:#d4ebda}.logo img{border-radius:7px}.links{gap:26px;color:#fff;font-weight:600;font-size:14px}.links a{padding:14px 0}.links a:hover{color:#d9f5dd}.hero{background:#fff;border-bottom:1px solid var(--line);overflow:visible}.hero-grid{padding:27px 22px 25px;grid-template-columns:1fr auto;gap:20px}.eyebrow{font-size:10px;letter-spacing:1.5px}.dot{box-shadow:none;width:7px;height:7px}h1{font-size:clamp(30px,4vw,45px);letter-spacing:-1.2px;line-height:1.15;margin:8px 0 6px}.hero p{font-size:15px;color:var(--muted);margin:0}.matchday-label{display:flex;align-items:center;gap:12px;padding:13px 17px;border:1px solid var(--line);border-radius:5px;background:#f8fbf8}.matchday-label strong,.matchday-label small{display:block}.matchday-label strong{font-size:15px}.matchday-label small{font-size:12px;color:var(--muted)}.mini-ball{font-size:25px}.portal{padding-top:12px}.section{padding:22px 0 26px;scroll-margin-top:100px}.section-head{margin-bottom:14px;align-items:center;border-bottom:2px solid var(--green);padding-bottom:11px}.section-head h2{font-size:25px;letter-spacing:-.35px;margin:0 0 4px}.section-head p{font-size:14px;margin:0;color:var(--muted)}.pill{border-radius:4px;padding:6px 10px;border:1px solid #d5e8d8;background:#f3f8f3;color:#26623d}.panel{border-radius:5px;box-shadow:none}.filters{background:#f8faf8;padding:13px 16px;gap:10px}.field{font-size:12px}input,select{border-color:#d5dfd5;border-radius:4px;background:#fff;font-size:14px;min-height:39px}.match{padding:16px 18px;grid-template-columns:84px 1fr auto;gap:18px;min-height:81px}.match:hover{background:#f8fbf8}.match .time{font-size:21px;color:#132d1b}.match strong{font-size:16px}.match .detail{border-radius:4px;color:#fff;background:var(--green);font-weight:700;font-size:13px;padding:10px 14px}.match .detail:hover{background:var(--deep)}.source{font-size:12px;padding:10px 16px;color:#63716a}.channels{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.channel{border-radius:5px;padding:14px;gap:6px}.channel-symbol{height:72px;border:1px solid #e1e8e2;background:#f8faf8;border-radius:4px;font-size:25px;letter-spacing:-1px;font-weight:900;color:#234d34}.channel:nth-child(1) .channel-symbol{color:#075c40}.channel:nth-child(2) .channel-symbol{color:#17457e}.channel:nth-child(3) .channel-symbol{color:#b81724}.channel:nth-child(4) .channel-symbol{color:#147746}.channel:nth-child(5) .channel-symbol{color:#173f68}.channel:nth-child(6) .channel-symbol{color:#101514}.channel h3{font-size:16px;margin:2px 0}.channel p{font-size:13px;line-height:1.45}.channel a{padding-top:9px;font-size:13px}.leagues{gap:8px}.league{border-radius:4px;padding:12px;font-size:14px}.faq details{padding:13px 16px}.foot{background:#0d3021}.foot p{color:#c6d5cb}.footer-flex{align-items:center}
-@media(max-width:760px){.wrap{padding:0 14px}.nav{height:auto;padding-top:12px;padding-bottom:9px;gap:4px}.links{gap:19px;padding:0;font-size:13px}.links a{padding:9px 0}.hero-grid{padding:20px 14px;display:block}.matchday-label{display:none}.hero p{font-size:14px}h1{letter-spacing:-.5px;font-size:32px}.portal{padding-top:5px}.section{padding:16px 0 21px}.section-head{align-items:flex-start;flex-direction:row;gap:8px}.section-head h2{font-size:22px}.section-head p{font-size:12px}.section-head .pill{font-size:10px;white-space:nowrap}.filters{padding:11px;gap:8px}.field:not(.grow){min-width:0}.field select{width:100%;min-width:0}.match{grid-template-columns:56px 1fr;gap:8px;padding:14px 12px}.match .time{font-size:19px}.match strong{font-size:15px}.match .detail{grid-column:2;padding:5px 10px}.channels{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.channel{padding:10px}.channel-symbol{height:62px;font-size:19px}.channel h3{font-size:15px}.channel p{font-size:12px}.leagues{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:370px){.channels{grid-template-columns:1fr}.section-head{flex-wrap:wrap}}
-</style>
-</head><body><a class="skip" href="#agenda">Ir a la agenda</a>
-<header class="top"><div class="wrap nav"><a class="logo" href="./" aria-label="Fútbol Libre inicio"><img src="/favicon.svg" alt="" width="43" height="43"><span>FÚTBOL <em>LIBRE</em><small>AGENDA DEPORTIVA</small></span></a><nav class="links" aria-label="Menú principal"><a href="./">Inicio</a><a href="#agenda">Agenda</a><a href="#canales">Canales</a><a href="#ligas">Ligas</a><a href="#preguntas">Preguntas</a></nav></div></header>
-<main><div class="hero"><div class="wrap hero-grid"><div><div class="eyebrow"><span class="dot"></span> PROGRAMACIÓN DEPORTIVA</div><h1>Fútbol Libre en vivo</h1><p>Horarios de partidos, canales y competiciones de fútbol. Consulta la programación disponible en tu zona.</p></div><div class="matchday-label"><span class="mini-ball">⚽</span><div><strong>Agenda de fútbol</strong><small>Horarios locales · Fuentes oficiales</small></div></div></div></div>
-<div class="wrap portal"><section id="agenda" class="section"><div class="section-head"><div><h2>Agenda de partidos</h2><p>Busca un equipo y consulta la programación oficial disponible.</p></div><span id="localdate" class="pill">Horarios locales</span></div><div class="panel"><div class="filters"><label class="field grow">Buscar partido<input id="search" type="search" placeholder="Ej. Chelsea, Arsenal, Manchester..." autocomplete="off"></label><label class="field">Día<select id="date"><option value="all">Próximos días</option></select></label><label class="field">Competición<select id="competition"><option value="all">Todas las competiciones</option><option>Premier League</option></select></label></div><div id="matches" aria-live="polite"><article class="match" data-date="2026-12-27T14:00:00Z" data-competition="Premier League"><div><time class="time" datetime="2026-12-27T14:00:00Z">14:00</time><small>GMT</small></div><div><small>Premier League · 27 dic.</small><strong>Coventry City — Chelsea</strong></div><a class="detail" href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17" target="_blank" rel="noopener">Ficha oficial ↗</a></article><article class="match" data-date="2026-12-27T16:30:00Z" data-competition="Premier League"><div><time class="time" datetime="2026-12-27T16:30:00Z">16:30</time><small>GMT</small></div><div><small>Premier League · 27 dic.</small><strong>Manchester United — Nottingham Forest</strong></div><a class="detail" href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17" target="_blank" rel="noopener">Ficha oficial ↗</a></article><article class="match" data-date="2026-12-27T19:00:00Z" data-competition="Premier League"><div><time class="time" datetime="2026-12-27T19:00:00Z">19:00</time><small>GMT</small></div><div><small>Premier League · 27 dic.</small><strong>Crystal Palace — Arsenal</strong></div><a class="detail" href="https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17" target="_blank" rel="noopener">Ficha oficial ↗</a></article></div><p id="empty" class="empty" hidden>No hay partidos en esta selección. Consulta el calendario oficial de tu liga.</p><div class="source">Agenda parcial verificada el 27 dic. 2026 · Los horarios pueden cambiar. <a href="https://www.premierleague.com/en/news/4713230" target="_blank" rel="noopener">Calendario oficial de Premier League</a>. No muestra marcadores en directo.</div></div></section>
-<section id="canales" class="section"><div class="section-head"><div><h2>Canales y plataformas oficiales</h2><p>La disponibilidad depende del país, el torneo y el servicio.</p></div><span class="pill">Enlaces oficiales</span></div><div class="channels">
-<article class="channel"><div class="channel-symbol">FIFA+</div><h3>FIFA+ en DAZN</h3><p>Partidos seleccionados, resúmenes y archivo futbolístico.</p><a href="https://inside.fifa.com/organisation/media-releases/fifa-plus-dazn-global-home-of-football" target="_blank" rel="noopener">Información oficial <span>↗</span></a></article>
-<article class="channel"><div class="channel-symbol">UEFA.tv</div><h3>UEFA.tv</h3><p>Contenido oficial de UEFA, con disponibilidad según región.</p><a href="https://www.uefa.tv/" target="_blank" rel="noopener">Abrir plataforma <span>↗</span></a></article>
-<article class="channel"><div class="channel-symbol">ESPN</div><h3>ESPN</h3><p>Resultados, noticias y programación deportiva.</p><a href="https://www.espn.com.mx/futbol/" target="_blank" rel="noopener">Ver programación <span>↗</span></a></article>
-<article class="channel"><div class="channel-symbol">TUDN</div><h3>TUDN</h3><p>Noticias, horarios y cobertura de fútbol.</p><a href="https://www.tudn.com/" target="_blank" rel="noopener">Abrir sitio oficial <span>↗</span></a></article>
-<article class="channel"><div class="channel-symbol">FOX SPORTS</div><h3>FOX Sports México</h3><p>Programación y actualidad de deportes en México.</p><a href="https://www.foxsports.com.mx/" target="_blank" rel="noopener">Consultar canal <span>↗</span></a></article>
-<article class="channel"><div class="channel-symbol">DAZN</div><h3>DAZN</h3><p>Deportes según derechos y opciones de tu país.</p><a href="https://www.dazn.com/" target="_blank" rel="noopener">Abrir plataforma <span>↗</span></a></article></div></section>
-<section id="ligas" class="section"><div class="section-head"><div><h2>Explora las ligas de fútbol</h2><p>Consulta el calendario actualizado en la página oficial de cada torneo.</p></div></div><div class="leagues"><a class="league" href="https://ligamx.net/" target="_blank" rel="noopener">🇲🇽 Liga MX <small>México ↗</small></a><a class="league" href="https://www.laliga.com/" target="_blank" rel="noopener">🇪🇸 LaLiga <small>España ↗</small></a><a class="league" href="https://www.premierleague.com/en/matches" target="_blank" rel="noopener">🏴 Premier League <small>Inglaterra ↗</small></a><a class="league" href="https://es.uefa.com/uefachampionsleague/" target="_blank" rel="noopener">🏆 Champions League <small>Europa ↗</small></a><a class="league" href="https://www.conmebol.com/" target="_blank" rel="noopener">🌎 Libertadores <small>Sudamérica ↗</small></a><a class="league" href="https://www.ligaprofesional.ar/" target="_blank" rel="noopener">🇦🇷 Liga Profesional <small>Argentina ↗</small></a><a class="league" href="https://www.legaseriea.it/" target="_blank" rel="noopener">🇮🇹 Serie A <small>Italia ↗</small></a><a class="league" href="https://www.bundesliga.com/" target="_blank" rel="noopener">🇩🇪 Bundesliga <small>Alemania ↗</small></a></div></section>
-<section id="preguntas" class="section"><div class="section-head"><div><h2>Preguntas frecuentes</h2></div></div><div class="panel faq"><details open><summary>¿Es gratis consultar Fútbol Libre?</summary><p>Sí, consultar nuestra guía no requiere una cuenta ni un pago. Algunos proveedores oficiales pueden requerir una suscripción o tener restricciones geográficas.</p></details><details><summary>¿Cómo se muestran los horarios?</summary><p>La agenda convierte la hora programada a la zona horaria del navegador. Si el reloj es incorrecto, verifica el calendario oficial.</p></details><details><summary>¿Dónde puedo ver el partido en directo?</summary><p>Abre la página del torneo para verificar su programación y su lista de operadores autorizados en tu país. <a href="https://es.uefa.com/news/0258-0e9533031260-37a6195f5f8a-1000--donde-ver-la-champions/" target="_blank" rel="noopener">Socios de retransmisión de UEFA</a>.</p></details><details><summary>¿Fútbol Libre transmite partidos?</summary><p>No. Somos una guía independiente de horarios y plataformas oficiales, sin alojamiento ni retransmisión de video.</p></details></div></section>
-</div></main>
-<footer class="foot"><div class="wrap footer-flex"><div><strong>Fútbol Libre</strong><p>Guía independiente de fútbol. No afiliada a las ligas, equipos, canales ni a otros sitios con nombres similares. Los derechos de transmisión pertenecen a sus titulares.</p><p>© 2026 Fútbol Libre.</p></div><a href="./">Volver al inicio ↑</a></div></footer>
-<script>
-(()=>{const list=document.getElementById('matches'),rows=[...list.querySelectorAll('.match')],search=document.getElementById('search'),date=document.getElementById('date'),competition=document.getElementById('competition'),empty=document.getElementById('empty'),fmtTime=new Intl.DateTimeFormat('es',{hour:'2-digit',minute:'2-digit',hour12:false}),fmtDate=new Intl.DateTimeFormat('es',{day:'numeric',month:'short'}),key=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;document.getElementById('localdate').textContent=tz.replaceAll('_',' ');for(const r of rows){const d=new Date(r.dataset.date);r.dataset.local=key(d);r.querySelector('time').textContent=fmtTime.format(d);r.querySelector('time + small').textContent=fmtDate.format(d);r.querySelector('.match > div:nth-child(2) small').textContent=r.dataset.competition+' · '+fmtDate.format(d)}for(const v of [...new Set(rows.map(r=>r.dataset.local))]){const opt=document.createElement('option');opt.value=v;opt.textContent=fmtDate.format(new Date(v+'T12:00:00'));date.append(opt)}function apply(){const q=search.value.trim().toLocaleLowerCase('es');let n=0;for(const r of rows){const show=(!q||r.textContent.toLocaleLowerCase('es').includes(q))&&(date.value==='all'||r.dataset.local===date.value)&&(competition.value==='all'||r.dataset.competition===competition.value);r.hidden=!show;r.style.display=show?'':'none';if(show)n++}empty.hidden=n>0}search.addEventListener('input',apply);date.addEventListener('change',apply);competition.addEventListener('change',apply);apply()})();
-</script></body></html>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Fútbol Libre — Inicio">
+        <img src="/favicon.svg" alt="" width="38" height="38">
+        <span>
+          <span class="brand-name">FÚTBOL <em>LIBRE</em></span>
+          <span class="brand-sub">Agenda &amp; Canales</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú de navegación">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="./">Inicio</a>
+        <a href="#agenda">Agenda</a>
+        <a href="/deportes/">Deportes</a>
+        <a href="#reproductor">Reproductor</a>
+        <a href="#canales">Canales</a>
+        <a href="/nosotros/">Nosotros</a>
+        <a href="/contacto/">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="masthead" aria-labelledby="page-title">
+      <div class="wrap masthead-inner">
+        <div>
+          <p class="eyebrow">Portal informativo de fútbol</p>
+          <h1 id="page-title">Fútbol Libre en vivo</h1>
+          <p class="masthead-lead">Agenda verificada de partidos en tu horario local, guía de canales deportivos y enlaces oficiales por competición.</p>
+        </div>
+        <div class="masthead-stats" aria-label="Resumen de la agenda">
+          <div class="stat-box">
+            <strong id="stat-total">13 partidos</strong>
+            <span>Programación verificada</span>
+          </div>
+          <div class="stat-box">
+            <strong id="stat-verified">27 dic. 2026</strong>
+            <span>Última revisión</span>
+          </div>
+          <div class="stat-box">
+            <strong id="tz-label">UTC / Local</strong>
+            <span>Zona horaria detectada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap portal">
+      <section id="agenda" class="section" aria-labelledby="agenda-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="agenda-heading">Agenda de partidos</h2>
+            <p>Filtra por equipo, día o competición. Los horarios se ajustan automáticamente a tu navegador.</p>
+          </div>
+          <span id="result-count" class="pill" aria-live="polite">13 partidos</span>
+        </div>
+
+        <div class="panel">
+          <div class="toolbar">
+            <label class="field field-grow">
+              Buscar equipo, liga o canal
+              <input id="search" type="search" placeholder="Ej. Chelsea, Arsenal, Liverpool, Everton..." autocomplete="off">
+            </label>
+            <label class="field">
+              Competición
+              <select id="competition">
+                <option value="all">Todas las competiciones</option>
+                <option value="Premier League">Premier League</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="day-tabs" class="day-tabs" role="group" aria-label="Filtrar por fecha"></div>
+
+          <div id="matches" aria-live="polite">
+            <div class="date-group-header">domingo, 27 de diciembre de 2026<span>3 encuentros</span></div>
+            <article class="match-row" data-id="pl-2026-mw17-cov-che" data-date="2026-12-27T14:00:00Z" data-competition="Premier League" data-round="Jornada 17" data-home="Coventry City" data-away="Chelsea" data-official-url="https://www.premierleague.com/en/matches" data-channel-hint="ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)">
+              <div class="match-time"><time datetime="2026-12-27T14:00:00Z">14:00</time><small>GMT</small></div>
+              <div class="match-info">
+                <div class="match-meta"><span class="comp-tag">Premier League</span><span>· Jornada 17</span></div>
+                <div class="match-teams">Coventry City — Chelsea</div>
+                <div class="match-channel-hint">ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)</div>
+              </div>
+              <span class="status-badge">Programado</span>
+              <div class="match-actions">
+                <a class="btn" href="https://www.premierleague.com/en/matches" target="_blank" rel="noopener noreferrer">Oficial ↗</a>
+              </div>
+            </article>
+            <article class="match-row" data-id="pl-2026-mw17-mun-nfo" data-date="2026-12-27T16:30:00Z" data-competition="Premier League" data-round="Jornada 17" data-home="Manchester United" data-away="Nottingham Forest" data-official-url="https://www.premierleague.com/en/matches" data-channel-hint="ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)">
+              <div class="match-time"><time datetime="2026-12-27T16:30:00Z">16:30</time><small>GMT</small></div>
+              <div class="match-info">
+                <div class="match-meta"><span class="comp-tag">Premier League</span><span>· Jornada 17</span></div>
+                <div class="match-teams">Manchester United — Nottingham Forest</div>
+                <div class="match-channel-hint">ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)</div>
+              </div>
+              <span class="status-badge">Programado</span>
+              <div class="match-actions">
+                <a class="btn" href="https://www.premierleague.com/en/matches" target="_blank" rel="noopener noreferrer">Oficial ↗</a>
+              </div>
+            </article>
+            <article class="match-row" data-id="pl-2026-mw17-cry-ars" data-date="2026-12-27T19:00:00Z" data-competition="Premier League" data-round="Jornada 17" data-home="Crystal Palace" data-away="Arsenal" data-official-url="https://www.premierleague.com/en/matches" data-channel-hint="ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)">
+              <div class="match-time"><time datetime="2026-12-27T19:00:00Z">19:00</time><small>GMT</small></div>
+              <div class="match-info">
+                <div class="match-meta"><span class="comp-tag">Premier League</span><span>· Jornada 17</span></div>
+                <div class="match-teams">Crystal Palace — Arsenal</div>
+                <div class="match-channel-hint">ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)</div>
+              </div>
+              <span class="status-badge">Programado</span>
+              <div class="match-actions">
+                <a class="btn" href="https://www.premierleague.com/en/matches" target="_blank" rel="noopener noreferrer">Oficial ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <p id="empty" class="empty-state" hidden>No se encontraron partidos con ese filtro. Prueba otro equipo o selecciona “Todos”.</p>
+
+          <div id="schedule-source-note" class="schedule-source">
+            Actualizado el 27 dic. 2026 · Serie A en pausa invernal el 26–27 dic. 2026 (reanuda el 2–3 ene. 2027). Los horarios pueden cambiar según el organizador. Fuente: <a href="https://www.premierleague.com/en/matches" target="_blank" rel="noopener noreferrer">Calendario oficial de Premier League</a>.
+          </div>
+        </div>
+      </section>
+
+      <section id="reproductor" class="section" aria-labelledby="player-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="player-heading">Centro de visualización y señales</h2>
+            <p>Reproductor reservado para emisiones con incrustación autorizada y enlaces directos cuando el titular la restringe.</p>
+          </div>
+          <span class="pill">Solo fuentes oficiales</span>
+        </div>
+
+        <div class="panel player-layout">
+          <div class="player-stage">
+            <div class="player-bar">
+              <strong id="player-title">FIFA+ en DAZN</strong>
+              <div class="player-bar-actions">
+                <button type="button" class="player-ctrl" id="player-reload" disabled>↻ Recargar</button>
+                <button type="button" class="player-ctrl" id="player-close" disabled>Cerrar</button>
+              </div>
+            </div>
+            <div id="player-viewport" class="player-viewport">
+              <div class="player-placeholder">
+                <span class="ph-badge">Plataforma oficial</span>
+                <h3>FIFA+ en DAZN</h3>
+                <p>Partidos seleccionados, archivo histórico y resúmenes oficiales. La señal se abre directamente en la plataforma autorizada.</p>
+                <a class="btn" href="https://inside.fifa.com/organisation/media-releases/fifa-plus-dazn-global-home-of-football" target="_blank" rel="noopener noreferrer">Abrir en sitio oficial ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="player-side" aria-label="Selector de canales y plataformas">
+            <div class="player-side-head">Seleccionar canal o plataforma</div>
+            <div id="source-list" class="source-list"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="canales" class="section" aria-labelledby="channels-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="channels-heading">Canales deportivos oficiales</h2>
+            <p>Consulta la disponibilidad por región y accede directamente al portal de cada operador.</p>
+          </div>
+          <span class="pill">8 plataformas</span>
+        </div>
+
+        <div class="channels-grid">
+          <article class="channel-card">
+            <div class="channel-mark c-fifa">FIFA+</div>
+            <div class="channel-card-head">
+              <h3>FIFA+ en DAZN</h3>
+              <span class="region-tag">Global</span>
+            </div>
+            <p>Partidos seleccionados, resúmenes y archivo oficial de torneos FIFA.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/fifa-plus/">Ver ficha</a>
+              <a href="https://inside.fifa.com/organisation/media-releases/fifa-plus-dazn-global-home-of-football" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-uefa">UEFA.tv</div>
+            <div class="channel-card-head">
+              <h3>UEFA.tv</h3>
+              <span class="region-tag">Por región</span>
+            </div>
+            <p>Contenido oficial de UEFA, categorías juveniles, femenino y resúmenes.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/uefa-tv/">Ver ficha</a>
+              <a href="https://www.uefa.tv/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-espn">ESPN</div>
+            <div class="channel-card-head">
+              <h3>ESPN</h3>
+              <span class="region-tag">MX / LATAM</span>
+            </div>
+            <p>Horarios, resultados y cobertura deportiva en canales autorizados.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/espn/">Ver ficha</a>
+              <a href="https://www.espn.com.mx/futbol/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-tudn">TUDN</div>
+            <div class="channel-card-head">
+              <h3>TUDN</h3>
+              <span class="region-tag">MX / US</span>
+            </div>
+            <p>Fútbol mexicano, selecciones y torneos internacionales en español.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/tudn/">Ver ficha</a>
+              <a href="https://www.tudn.com/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-fox">FOX SPORTS</div>
+            <div class="channel-card-head">
+              <h3>FOX Sports MX</h3>
+              <span class="region-tag">México</span>
+            </div>
+            <p>Programación diaria y transmisiones deportivas para territorio mexicano.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/fox-sports-mexico/">Ver ficha</a>
+              <a href="https://www.foxsports.com.mx/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-dazn">DAZN</div>
+            <div class="channel-card-head">
+              <h3>DAZN</h3>
+              <span class="region-tag">Por país</span>
+            </div>
+            <p>Ligas europeas y eventos deportivos sujetos a derechos locales.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/dazn/">Ver ficha</a>
+              <a href="https://www.dazn.com/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-claro">CLARO</div>
+            <div class="channel-card-head">
+              <h3>Claro Sports</h3>
+              <span class="region-tag">LATAM</span>
+            </div>
+            <p>Actualidad, programación y eventos seleccionados para Latinoamérica.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/claro-sports/">Ver ficha</a>
+              <a href="https://www.clarosports.com/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <div class="channel-mark c-vix">ViX</div>
+            <div class="channel-card-head">
+              <h3>ViX Deportes</h3>
+              <span class="region-tag">MX / US</span>
+            </div>
+            <p>Cobertura en español de ligas locales e internacionales en streaming.</p>
+            <div class="channel-card-actions">
+              <a href="/canales/vix/">Ver ficha</a>
+              <a href="https://vix.com/" target="_blank" rel="noopener noreferrer">Sitio oficial ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="ligas" class="section" aria-labelledby="leagues-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="leagues-heading">Competiciones y calendarios oficiales</h2>
+            <p>Accede directamente al calendario oficial de cada liga para confirmar reprogramaciones.</p>
+          </div>
+        </div>
+
+        <div class="leagues-grid">
+          <a class="league-card" href="https://ligamx.net/" target="_blank" rel="noopener noreferrer">
+            <span>Liga MX<small>México</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://www.laliga.com/" target="_blank" rel="noopener noreferrer">
+            <span>LaLiga<small>España</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://www.premierleague.com/en/matches" target="_blank" rel="noopener noreferrer">
+            <span>Premier League<small>Inglaterra</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://es.uefa.com/uefachampionsleague/" target="_blank" rel="noopener noreferrer">
+            <span>Champions League<small>Europa</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://www.conmebol.com/" target="_blank" rel="noopener noreferrer">
+            <span>Copa Libertadores<small>Sudamérica</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://www.ligaprofesional.ar/" target="_blank" rel="noopener noreferrer">
+            <span>Liga Profesional<small>Argentina</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://www.legaseriea.it/" target="_blank" rel="noopener noreferrer">
+            <span>Serie A<small>Italia</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="league-card" href="https://www.bundesliga.com/" target="_blank" rel="noopener noreferrer">
+            <span>Bundesliga<small>Alemania</small></span><span class="league-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="preguntas" class="section" aria-labelledby="faq-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="faq-heading">Preguntas frecuentes</h2>
+          </div>
+        </div>
+
+        <div class="panel faq-list">
+          <details open>
+            <summary>¿Es gratis consultar Fútbol Libre?</summary>
+            <p>Sí. Consultar la agenda, los horarios y la guía de canales no requiere cuenta ni pago. Algunos operadores oficiales pueden pedir suscripción o tener restricciones por país.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se calculan los horarios de los partidos?</summary>
+            <p>Todos los partidos se guardan en hora universal (UTC) y tu navegador los convierte automáticamente a tu zona horaria local.</p>
+          </details>
+          <details>
+            <summary>¿Fútbol Libre retransmite partidos en vivo?</summary>
+            <p>No retransmitimos señales no autorizadas. Solo mostramos un reproductor integrado cuando el titular permite su incrustación y enlaces directos a las plataformas oficiales en el resto de los casos. Consulta la lista de <a href="https://es.uefa.com/news/0258-0e9533031260-37a6195f5f8a-1000--donde-ver-la-champions/" target="_blank" rel="noopener noreferrer">socios de retransmisión de UEFA</a> para ver operadores por país.</p>
+          </details>
+          <details>
+            <summary>¿Con qué frecuencia se actualiza la agenda?</summary>
+            <p>La programación se mantiene en un archivo de datos separado basado en calendarios oficiales. La fecha de la última verificación siempre aparece al pie de la tabla.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <span class="footer-brand">
+          <img src="/favicon.svg" alt="" width="24" height="24">
+          Fútbol Libre
+        </span>
+        <p>Guía independiente de horarios y canales oficiales de fútbol. No afiliada a las ligas, equipos, canales ni a otros sitios con nombres similares. Los derechos de transmisión pertenecen a sus titulares.</p>
+        <p>© 2026 Fútbol Libre.</p>
+      </div>
+      <nav class="footer-links" aria-label="Enlaces legales e informativos">
+        <a href="/deportes/">Deportes</a>
+        <a href="/nosotros/">Nosotros</a>
+        <a href="/contacto/">Contacto</a>
+        <a href="/politica-de-privacidad/">Privacidad</a>
+        <a href="/terminos-y-condiciones/">Términos</a>
+        <a href="/dmca/">DMCA</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js" defer></script>
+</body>
+</html>
