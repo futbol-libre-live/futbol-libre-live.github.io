@@ -1,0 +1,4 @@
+{
+  "_comment": "Admin-controlled manual fixture corrections. Overrides in this file ALWAYS take precedence over automated API syncs.",
+  "overrides": {}
+}

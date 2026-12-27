@@ -1,0 +1,93 @@
+{
+  "provider": "api-football",
+  "apiBaseUrl": "https://v3.football.api-sports.io",
+  "documentationUrl": "https://www.api-football.com/documentation-v3",
+  "rateLimit": {
+    "minDelaySeconds": 1.0,
+    "maxRequestsPerRun": 20,
+    "cacheTtlSeconds": 900,
+    "maxRetries": 3
+  },
+  "competitions": [
+    {
+      "id": "premier-league",
+      "providerId": 39,
+      "name": "Premier League",
+      "country": "Inglaterra",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.premierleague.com/en/matches",
+      "defaultChannel": "ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)"
+    },
+    {
+      "id": "laliga",
+      "providerId": 140,
+      "name": "LaLiga",
+      "country": "España",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.laliga.com/",
+      "defaultChannel": "SKY Sports / Izzi (MX) · ESPN / DAZN (según país)"
+    },
+    {
+      "id": "bundesliga",
+      "providerId": 78,
+      "name": "Bundesliga",
+      "country": "Alemania",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.bundesliga.com/",
+      "defaultChannel": "SKY Sports (MX) · ESPN / Disney+ (LATAM)"
+    },
+    {
+      "id": "serie-a",
+      "providerId": 135,
+      "name": "Serie A",
+      "country": "Italia",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.legaseriea.it/",
+      "defaultChannel": "ESPN / Disney+ (LATAM según derechos)"
+    },
+    {
+      "id": "ligue-1",
+      "providerId": 61,
+      "name": "Ligue 1",
+      "country": "Francia",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.ligue1.com/",
+      "defaultChannel": "ESPN / Caliente TV (según derechos)"
+    },
+    {
+      "id": "champions-league",
+      "providerId": 2,
+      "name": "Champions League",
+      "country": "Europa",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://es.uefa.com/uefachampionsleague/",
+      "defaultChannel": "TNT Sports / Max (MX) · ESPN / Disney+ (LATAM)"
+    },
+    {
+      "id": "liga-mx",
+      "providerId": 262,
+      "name": "Liga MX",
+      "country": "México",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://ligamx.net/",
+      "defaultChannel": "TUDN / ViX / FOX Sports MX / ESPN (según club)"
+    },
+    {
+      "id": "copa-libertadores",
+      "providerId": 13,
+      "name": "Copa Libertadores",
+      "country": "Sudamérica",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.conmebol.com/",
+      "defaultChannel": "ESPN / Disney+ (LATAM según derechos)"
+    }
+  ]
+}

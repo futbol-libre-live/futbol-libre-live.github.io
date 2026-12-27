@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-27T12:22:40Z",
+  "lastSyncStatus": "skipped_no_key",
+  "totalFixtures": 13,
+  "upcomingFixtures": 13,
+  "overriddenFixtures": 0,
+  "duplicateGroups": [],
+  "missingRequiredFields": [],
+  "outdatedUnsettledFixtures": [],
+  "recentSyncRuns": [
+    {
+      "provider": "api-football",
+      "started_at": "2026-12-27T12:22:40Z",
+      "finished_at": "2026-12-27T12:22:40Z",
+      "status": "skipped_no_key",
+      "requests_used": 0,
+      "fixtures_upserted": 0,
+      "fixtures_changed": 0,
+      "error_message": null
+    }
+  ],
+  "healthy": true
+}

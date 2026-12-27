@@ -167,7 +167,36 @@
     return null;
   }
 
-  function getMatchStatus(kickoffIso) {
+  const VERIFIED_STATUS_META = {
+    TBD: { label: 'Por confirmar', cls: 'is-done' },
+    PST: { label: 'Aplazado', cls: 'is-done' },
+    CANC: { label: 'Cancelado', cls: 'is-done' },
+    ABD: { label: 'Suspendido', cls: 'is-done' },
+    SUSP: { label: 'Suspendido', cls: 'is-done' },
+    INT: { label: 'Interrumpido', cls: 'is-live' },
+    '1H': { label: 'En juego (1T)', cls: 'is-live' },
+    HT: { label: 'Descanso', cls: 'is-live' },
+    '2H': { label: 'En juego (2T)', cls: 'is-live' },
+    ET: { label: 'Prórroga', cls: 'is-live' },
+    BT: { label: 'Descanso prórroga', cls: 'is-live' },
+    P: { label: 'Penales', cls: 'is-live' },
+    FT: { label: 'Finalizado', cls: 'is-done' },
+    AET: { label: 'Finalizado (Prórroga)', cls: 'is-done' },
+    PEN: { label: 'Finalizado (Penales)', cls: 'is-done' },
+    AWD: { label: 'Resultado oficial', cls: 'is-done' },
+    WO: { label: 'Walkover', cls: 'is-done' }
+  };
+
+  function getMatchStatus(match) {
+    const code = (match.statusCode || '').toUpperCase();
+    // Always trust explicit verified provider/admin lifecycle status first
+    if (code && code !== 'NS' && VERIFIED_STATUS_META[code]) {
+      const meta = VERIFIED_STATUS_META[code];
+      const sub = match.elapsed && meta.cls === 'is-live' ? `${match.elapsed}'` : '';
+      return { label: match.statusLabel || meta.label, cls: meta.cls, sub };
+    }
+
+    const kickoffIso = match.kickoffUtc || match;
     const now = Date.now();
     const start = new Date(kickoffIso).getTime();
     const end = start + 115 * 60 * 1000;
@@ -175,7 +204,7 @@
 
     if (now >= start && now <= end) {
       const elapsed = Math.max(1, Math.floor((now - start) / 60000));
-      return { label: 'En curso', cls: 'is-live', sub: `~${Math.min(elapsed, 115)} min` };
+      return { label: 'En horario', cls: 'is-live', sub: `~${Math.min(elapsed, 115)} min` };
     }
     if (now > end) {
       return { label: 'Finalizado', cls: 'is-done', sub: '' };
@@ -188,6 +217,17 @@
       return { label: 'Programado', cls: '', sub };
     }
     return { label: 'Programado', cls: '', sub: '' };
+  }
+
+  function formatVerifiedScore(m) {
+    if (typeof m.homeScore !== 'number' || typeof m.awayScore !== 'number') return '';
+    let extra = '';
+    if (typeof m.homePenScore === 'number' && typeof m.awayPenScore === 'number') {
+      extra = ` (pen. ${m.homePenScore}-${m.awayPenScore})`;
+    } else if (typeof m.homeEtScore === 'number' && typeof m.awayEtScore === 'number') {
+      extra = ' (prórroga)';
+    }
+    return ` ${m.homeScore} – ${m.awayScore}${extra}`;
   }
 
   function updateClock() {
@@ -229,7 +269,8 @@
           shortDate: fmtShortDate.format(d),
           groupLabel: rel ? `${rel} — ${baseGroup}` : baseGroup,
           tabLabel: rel ? `${rel} · ${fmtShortDate.format(d)}` : fmtWeekdayShort.format(d),
-          status: getMatchStatus(m.kickoffUtc),
+          status: getMatchStatus(m),
+          scoreText: formatVerifiedScore(m),
           safeOfficialUrl: safeHttpsUrl(m.officialUrl) || '#',
           safeWatchUrl: safeHttpsUrl(m.watchUrl || m.officialUrl) || '#',
           safeEmbedUrl: m.allowEmbed ? safeHttpsUrl(m.embedUrl) : null
@@ -353,7 +394,7 @@
                 <span class="comp-tag">${escapeHtml(m.competition)}</span>
                 ${m.round ? `<span>· ${escapeHtml(m.round)}</span>` : ''}
               </div>
-              <div class="match-teams">${escapeHtml(m.home)} — ${escapeHtml(m.away)}</div>
+              <div class="match-teams">${escapeHtml(m.home)}${m.scoreText ? ` <strong>${escapeHtml(m.scoreText.trim())}</strong> ` : ' — '}${escapeHtml(m.away)}</div>
               <div class="match-channel-hint">${escapeHtml(m.channelHint)}</div>
             </div>
             <div class="status-col">
