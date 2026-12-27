@@ -4,6 +4,7 @@
   const OFFICIAL_SOURCES = [
     {
       id: 'fifa-plus',
+      slug: '/canales/fifa-plus/',
       name: 'FIFA+ en DAZN',
       region: 'Global',
       description: 'Partidos seleccionados, archivo histórico y resúmenes oficiales. La señal se abre directamente en la plataforma autorizada.',
@@ -14,6 +15,7 @@
     },
     {
       id: 'uefa-tv',
+      slug: '/canales/uefa-tv/',
       name: 'UEFA.tv',
       region: 'Global según país',
       description: 'Cobertura oficial de competiciones juveniles, femeninas, resúmenes y archivo UEFA según tu ubicación geográfica.',
@@ -24,6 +26,7 @@
     },
     {
       id: 'espn',
+      slug: '/canales/espn/',
       name: 'ESPN México / LATAM',
       region: 'MX / LATAM',
       description: 'Programación, noticias y transmisiones oficiales sujetas a derechos regionales y suscripción de TV de paga o streaming.',
@@ -34,6 +37,7 @@
     },
     {
       id: 'tudn',
+      slug: '/canales/tudn/',
       name: 'TUDN',
       region: 'MX / EE. UU.',
       description: 'Cobertura de Liga MX, selecciones nacionales y ligas europeas en sus canales y plataformas autorizadas.',
@@ -44,6 +48,7 @@
     },
     {
       id: 'fox-sports',
+      slug: '/canales/fox-sports-mexico/',
       name: 'FOX Sports México',
       region: 'México',
       description: 'Señales deportivas, horarios y cartelera oficial en México. No permite incrustación en sitios externos.',
@@ -54,6 +59,7 @@
     },
     {
       id: 'dazn',
+      slug: '/canales/dazn/',
       name: 'DAZN',
       region: 'Según país',
       description: 'Plataforma de streaming deportivo con derechos específicos según territorio. Abre su sitio para revisar planes y disponibilidad.',
@@ -64,6 +70,7 @@
     },
     {
       id: 'claro-sports',
+      slug: '/canales/claro-sports/',
       name: 'Claro Sports',
       region: 'LATAM',
       description: 'Noticias, eventos seleccionados y cobertura deportiva oficial en América Latina.',
@@ -74,6 +81,7 @@
     },
     {
       id: 'vix',
+      slug: '/canales/vix/',
       name: 'ViX Deportes',
       region: 'MX / LATAM / EE. UU.',
       description: 'Streaming oficial en español con cobertura de fútbol mexicano e internacional según derechos vigentes.',
@@ -94,6 +102,7 @@
     dayTabs: document.getElementById('day-tabs'),
     resultCount: document.getElementById('result-count'),
     tzLabel: document.getElementById('tz-label'),
+    liveClock: document.getElementById('live-clock'),
     totalMatchesStat: document.getElementById('stat-total'),
     verifiedStat: document.getElementById('stat-verified'),
     sourceNote: document.getElementById('schedule-source-note'),
@@ -105,6 +114,7 @@
   };
 
   const state = {
+    rawMatches: [],
     matches: [],
     selectedDay: 'all',
     query: '',
@@ -114,6 +124,7 @@
   };
 
   const fmtTime = new Intl.DateTimeFormat('es', { hour: '2-digit', minute: '2-digit', hour12: false });
+  const fmtClock = new Intl.DateTimeFormat('es', { hour: '2-digit', minute: '2-digit', hour12: false });
   const fmtShortDate = new Intl.DateTimeFormat('es', { day: 'numeric', month: 'short' });
   const fmtGroupDate = new Intl.DateTimeFormat('es', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const fmtWeekdayShort = new Intl.DateTimeFormat('es', { weekday: 'short', day: 'numeric', month: 'short' });
@@ -146,17 +157,43 @@
     ].join('-');
   }
 
+  function getRelativeDayTag(dateKey) {
+    const now = new Date();
+    const todayKey = localDateKey(now);
+    const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    const tomorrowKey = localDateKey(tomorrow);
+    if (dateKey === todayKey) return 'Hoy';
+    if (dateKey === tomorrowKey) return 'Mañana';
+    return null;
+  }
+
   function getMatchStatus(kickoffIso) {
     const now = Date.now();
     const start = new Date(kickoffIso).getTime();
     const end = start + 115 * 60 * 1000;
+    const diffMs = start - now;
+
     if (now >= start && now <= end) {
-      return { label: 'En curso', cls: 'is-live' };
+      const elapsed = Math.max(1, Math.floor((now - start) / 60000));
+      return { label: 'En curso', cls: 'is-live', sub: `~${Math.min(elapsed, 115)} min` };
     }
     if (now > end) {
-      return { label: 'Finalizado', cls: 'is-done' };
+      return { label: 'Finalizado', cls: 'is-done', sub: '' };
     }
-    return { label: 'Programado', cls: '' };
+    if (diffMs > 0 && diffMs <= 24 * 60 * 60 * 1000) {
+      const totalMins = Math.max(1, Math.round(diffMs / 60000));
+      const h = Math.floor(totalMins / 60);
+      const m = totalMins % 60;
+      const sub = h > 0 ? `en ${h} h ${m} min` : `en ${m} min`;
+      return { label: 'Programado', cls: '', sub };
+    }
+    return { label: 'Programado', cls: '', sub: '' };
+  }
+
+  function updateClock() {
+    if (!dom.liveClock) return;
+    const now = new Date();
+    dom.liveClock.textContent = `${fmtWeekdayShort.format(now)} · ${fmtClock.format(now)}`;
   }
 
   function readMatchesFromDom() {
@@ -181,14 +218,17 @@
       .map((m) => {
         const d = new Date(m.kickoffUtc);
         if (Number.isNaN(d.getTime())) return null;
+        const lKey = localDateKey(d);
+        const rel = getRelativeDayTag(lKey);
+        const baseGroup = fmtGroupDate.format(d);
         return {
           ...m,
           dateObj: d,
-          localKey: localDateKey(d),
+          localKey: lKey,
           localTime: fmtTime.format(d),
           shortDate: fmtShortDate.format(d),
-          groupLabel: fmtGroupDate.format(d),
-          tabLabel: fmtWeekdayShort.format(d),
+          groupLabel: rel ? `${rel} — ${baseGroup}` : baseGroup,
+          tabLabel: rel ? `${rel} · ${fmtShortDate.format(d)}` : fmtWeekdayShort.format(d),
           status: getMatchStatus(m.kickoffUtc),
           safeOfficialUrl: safeHttpsUrl(m.officialUrl) || '#',
           safeWatchUrl: safeHttpsUrl(m.watchUrl || m.officialUrl) || '#',
@@ -201,20 +241,20 @@
 
   function populateCompetitionFilter() {
     if (!dom.competitionSelect) return;
+    const prev = state.competition;
     const comps = [...new Set(state.matches.map((m) => m.competition))].sort((a, b) => a.localeCompare(b, 'es'));
     dom.competitionSelect.innerHTML =
       '<option value="all">Todas las competiciones</option>' +
       comps.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+    if (comps.includes(prev)) dom.competitionSelect.value = prev;
   }
 
   function renderDayTabs() {
     if (!dom.dayTabs) return;
-    const todayKey = localDateKey(new Date());
     const daysMap = new Map();
     for (const m of state.matches) {
       if (!daysMap.has(m.localKey)) {
-        const label = m.localKey === todayKey ? `Hoy · ${m.shortDate}` : m.tabLabel;
-        daysMap.set(m.localKey, label);
+        daysMap.set(m.localKey, m.tabLabel);
       }
     }
 
@@ -248,11 +288,21 @@
       if (state.selectedDay !== 'all' && m.localKey !== state.selectedDay) return false;
       if (state.competition !== 'all' && m.competition !== state.competition) return false;
       if (q) {
-        const haystack = `${m.home} ${m.away} ${m.competition} ${m.round} ${m.channelHint}`.toLocaleLowerCase('es');
+        const haystack = `${m.home} ${m.away} ${m.competition} ${m.round} ${m.channelHint} ${m.shortDate} ${m.groupLabel}`.toLocaleLowerCase('es');
         if (!haystack.includes(q)) return false;
       }
       return true;
     });
+  }
+
+  function resetFilters() {
+    state.selectedDay = 'all';
+    state.query = '';
+    state.competition = 'all';
+    if (dom.searchInput) dom.searchInput.value = '';
+    if (dom.competitionSelect) dom.competitionSelect.value = 'all';
+    renderDayTabs();
+    renderMatches();
   }
 
   function renderMatches() {
@@ -265,7 +315,14 @@
 
     if (filtered.length === 0) {
       dom.matchesContainer.innerHTML = '';
-      if (dom.emptyState) dom.emptyState.hidden = false;
+      if (dom.emptyState) {
+        dom.emptyState.hidden = false;
+        dom.emptyState.innerHTML =
+          'No se encontraron partidos con ese filtro. ' +
+          '<button type="button" class="btn btn-outline clear-filters-btn" id="clear-filters-btn">Limpiar filtros</button>';
+        const clearBtn = document.getElementById('clear-filters-btn');
+        if (clearBtn) clearBtn.addEventListener('click', resetFilters);
+      }
       return;
     }
 
@@ -299,7 +356,10 @@
               <div class="match-teams">${escapeHtml(m.home)} — ${escapeHtml(m.away)}</div>
               <div class="match-channel-hint">${escapeHtml(m.channelHint)}</div>
             </div>
-            <span class="status-badge ${m.status.cls}">${escapeHtml(m.status.label)}</span>
+            <div class="status-col">
+              <span class="status-badge ${m.status.cls}">${escapeHtml(m.status.label)}</span>
+              ${m.status.sub ? `<span class="countdown-label">${escapeHtml(m.status.sub)}</span>` : ''}
+            </div>
             <div class="match-actions">
               <button type="button" class="btn btn-outline match-watch-btn" data-match-id="${escapeHtml(m.id)}">Opciones</button>
               <a class="btn" href="${escapeHtml(m.safeOfficialUrl)}" target="_blank" rel="noopener noreferrer">Oficial ↗</a>
@@ -316,6 +376,7 @@
         if (!match) return;
         selectSource({
           id: `match-${match.id}`,
+          slug: null,
           name: `${match.home} — ${match.away}`,
           region: `${match.competition}${match.round ? ' · ' + match.round : ''}`,
           description: `${match.channelHint}. Horario local: ${match.localTime} (${match.shortDate}).`,
@@ -368,6 +429,10 @@
     }
 
     const safeLink = safeHttpsUrl(src.officialUrl) || '#';
+    const guideBtn = src.slug
+      ? `<a class="btn btn-outline" href="${escapeHtml(src.slug)}">Ver guía del canal</a> `
+      : '';
+
     dom.playerViewport.innerHTML = `
       <div class="player-placeholder">
         <span class="ph-badge">${escapeHtml(src.region || 'Plataforma oficial')}</span>
@@ -378,7 +443,7 @@
             ? `<button type="button" class="btn" id="load-embed-btn">Cargar reproductor autorizado</button> `
             : ''
         }
-        <a class="btn${canEmbed ? ' btn-outline' : ''}" href="${escapeHtml(
+        ${guideBtn}<a class="btn${canEmbed ? ' btn-outline' : ''}" href="${escapeHtml(
       safeLink
     )}" target="_blank" rel="noopener noreferrer">Abrir en sitio oficial ↗</a>
       </div>`;
@@ -454,9 +519,18 @@
     }
   }
 
+  function refreshStatuses() {
+    updateClock();
+    if (state.rawMatches.length === 0) return;
+    state.matches = enrichMatches(state.rawMatches);
+    renderDayTabs();
+    renderMatches();
+  }
+
   async function initSchedule() {
-    const fallback = readMatchesFromDom();
-    state.matches = enrichMatches(fallback);
+    state.rawMatches = readMatchesFromDom();
+    state.matches = enrichMatches(state.rawMatches);
+    updateClock();
 
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -472,7 +546,8 @@
       if (res.ok) {
         const payload = await res.json();
         if (Array.isArray(payload.matches) && payload.matches.length > 0) {
-          state.matches = enrichMatches(payload.matches);
+          state.rawMatches = payload.matches;
+          state.matches = enrichMatches(state.rawMatches);
         }
         if (payload.verifiedDateLabel && dom.verifiedStat) {
           dom.verifiedStat.textContent = payload.verifiedDateLabel;
@@ -494,6 +569,9 @@
     populateCompetitionFilter();
     renderDayTabs();
     renderMatches();
+
+    // Keep live clock, countdowns, and match statuses fresh automatically
+    setInterval(refreshStatuses, 30000);
   }
 
   bindControls();

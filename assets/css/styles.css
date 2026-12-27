@@ -921,6 +921,119 @@ select {
   border-top: 3px solid var(--green);
 }
 
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+.breadcrumbs a {
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+.breadcrumbs span[aria-hidden="true"] {
+  color: #8ea196;
+}
+
+/* Editorial SEO guide blocks */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.editorial-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+
+.editorial-card h3 {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.editorial-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.editorial-card a {
+  color: var(--green-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Compact inline live clock & reset */
+.live-clock {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: var(--green-soft);
+  border: 1px solid var(--green-border);
+  border-radius: var(--radius-sm);
+  padding: 4px 9px;
+  white-space: nowrap;
+}
+
+.countdown-label {
+  display: block;
+  font-size: 10.5px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-top: 2px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.clear-filters-btn {
+  margin-left: 8px;
+}
+
+.related-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 760px) {
+  .editorial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .status-col {
+    grid-column: 2;
+    align-items: flex-start;
+  }
+
+  .countdown-label {
+    text-align: left;
+  }
+
+  .related-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .footer-inner {
   display: flex;
   justify-content: space-between;

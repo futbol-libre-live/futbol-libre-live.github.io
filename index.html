@@ -3,16 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Fútbol Libre en Vivo: Agenda de Partidos y Canales Oficiales</title>
-  <meta name="robots" content="index,follow">
+  <title>Fútbol Libre en Vivo: Agenda de Partidos, Horarios y Canales Oficiales</title>
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
   <link rel="canonical" href="https://futbol-libre-live.github.io/">
-  <meta name="description" content="Consulta la agenda de fútbol verificada, horarios en tu zona horaria, competiciones y canales oficiales donde ver cada partido legalmente.">
+  <meta name="description" content="Agenda de fútbol verificada con horarios en tu zona horaria, estado en tiempo real y guía de canales oficiales como ESPN, TUDN, FOX Sports, DAZN y FIFA+.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fútbol Libre">
   <meta property="og:title" content="Fútbol Libre en Vivo | Agenda de Partidos y Canales Oficiales">
-  <meta property="og:description" content="Horarios actualizables de partidos, filtros por fecha y liga, y accesos directos a plataformas deportivas oficiales.">
+  <meta property="og:description" content="Horarios actualizables en tu zona horaria, filtros por fecha y liga, y accesos directos a plataformas deportivas oficiales.">
   <meta property="og:url" content="https://futbol-libre-live.github.io/">
+  <meta property="og:image" content="https://futbol-libre-live.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="es_MX">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fútbol Libre en Vivo | Agenda de Partidos y Canales Oficiales">
+  <meta name="twitter:description" content="Consulta partidos, horarios locales y dónde ver cada encuentro en plataformas oficiales.">
+  <meta name="twitter:image" content="https://futbol-libre-live.github.io/assets/og-image.png">
   <meta name="theme-color" content="#0e6b3c">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="./assets/css/styles.css">
@@ -39,10 +46,25 @@
         "@type": "CollectionPage",
         "@id": "https://futbol-libre-live.github.io/#webpage",
         "url": "https://futbol-libre-live.github.io/",
-        "name": "Fútbol Libre en Vivo: Agenda de Partidos y Canales Oficiales",
+        "name": "Fútbol Libre en Vivo: Agenda de Partidos, Horarios y Canales Oficiales",
         "inLanguage": "es",
         "isPartOf": { "@id": "https://futbol-libre-live.github.io/#website" },
-        "description": "Agenda de fútbol con horarios locales, ligas y enlaces a plataformas oficiales."
+        "description": "Agenda de fútbol con horarios locales, ligas y enlaces a plataformas oficiales.",
+        "primaryImageOfPage": "https://futbol-libre-live.github.io/assets/og-image.png"
+      },
+      {
+        "@type": "ItemList",
+        "name": "Canales deportivos oficiales",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "FIFA+ en DAZN", "url": "https://futbol-libre-live.github.io/canales/fifa-plus/" },
+          { "@type": "ListItem", "position": 2, "name": "UEFA.tv", "url": "https://futbol-libre-live.github.io/canales/uefa-tv/" },
+          { "@type": "ListItem", "position": 3, "name": "ESPN México y LATAM", "url": "https://futbol-libre-live.github.io/canales/espn/" },
+          { "@type": "ListItem", "position": 4, "name": "TUDN", "url": "https://futbol-libre-live.github.io/canales/tudn/" },
+          { "@type": "ListItem", "position": 5, "name": "FOX Sports México", "url": "https://futbol-libre-live.github.io/canales/fox-sports-mexico/" },
+          { "@type": "ListItem", "position": 6, "name": "DAZN", "url": "https://futbol-libre-live.github.io/canales/dazn/" },
+          { "@type": "ListItem", "position": 7, "name": "Claro Sports", "url": "https://futbol-libre-live.github.io/canales/claro-sports/" },
+          { "@type": "ListItem", "position": 8, "name": "ViX Deportes", "url": "https://futbol-libre-live.github.io/canales/vix/" }
+        ]
       },
       {
         "@type": "FAQPage",
@@ -149,7 +171,10 @@
             <h2 id="agenda-heading">Agenda de partidos</h2>
             <p>Filtra por equipo, día o competición. Los horarios se ajustan automáticamente a tu navegador.</p>
           </div>
-          <span id="result-count" class="pill" aria-live="polite">13 partidos</span>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <span id="live-clock" class="live-clock" aria-label="Hora local actual">--:--</span>
+            <span id="result-count" class="pill" aria-live="polite">13 partidos</span>
+          </div>
         </div>
 
         <div class="panel">
@@ -401,6 +426,33 @@
           <a class="league-card" href="https://www.bundesliga.com/" target="_blank" rel="noopener noreferrer">
             <span>Bundesliga<small>Alemania</small></span><span class="league-arrow" aria-hidden="true">↗</span>
           </a>
+        </div>
+      </section>
+
+      <section id="guia" class="section" aria-labelledby="guide-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="guide-heading">Guía rápida para seguir el fútbol en español</h2>
+            <p>Cómo usar la agenda, entender los derechos por país y abrir las señales oficiales sin rodeos.</p>
+          </div>
+        </div>
+        <div class="editorial-grid">
+          <article class="editorial-card">
+            <h3>Horarios automáticos en tu reloj local</h3>
+            <p>Cada partido se almacena en hora universal (UTC) y la página lo convierte automáticamente al huso horario de tu teléfono o computadora. Además, los estados de cada encuentro —programado, en curso o finalizado— se actualizan solos cada minuto con cuenta regresiva para el mismo día.</p>
+          </article>
+          <article class="editorial-card">
+            <h3>Canales disponibles en México y Latinoamérica</h3>
+            <p>Los derechos cambian según torneo y país. Revisa nuestras fichas de <a href="/canales/espn/">ESPN</a>, <a href="/canales/tudn/">TUDN</a>, <a href="/canales/fox-sports-mexico/">FOX Sports México</a>, <a href="/canales/claro-sports/">Claro Sports</a> y <a href="/canales/vix/">ViX Deportes</a>, o consulta el directorio completo en <a href="/deportes/">Deportes y competiciones</a>.</p>
+          </article>
+          <article class="editorial-card">
+            <h3>Fútbol internacional y plataformas globales</h3>
+            <p>Para competiciones de FIFA, torneos europeos y ligas extranjeras, puedes comprobar disponibilidad por territorio directamente en <a href="/canales/dazn/">DAZN</a>, <a href="/canales/fifa-plus/">FIFA+</a> y <a href="/canales/uefa-tv/">UEFA.tv</a> antes del inicio del partido.</p>
+          </article>
+          <article class="editorial-card">
+            <h3>Señales directas sin reproductores falsos</h3>
+            <p>En lugar de llenar la pantalla de ventanas emergentes o iframes caídos, el visor solo incrusta transmisiones cuando el titular autoriza su publicación externa. En el resto de los casos te lleva directo al operador oficial. Más información en <a href="/nosotros/">Nosotros</a> y <a href="/dmca/">DMCA</a>.</p>
+          </article>
         </div>
       </section>
 
