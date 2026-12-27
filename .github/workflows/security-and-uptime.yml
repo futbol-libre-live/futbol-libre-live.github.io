@@ -1,0 +1,77 @@
+name: Security Scan, Backup Test & Uptime Check
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Every 6 hours
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  security_and_backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run static security hygiene checks
+        run: |
+          python3 - <<'EOF'
+          import re
+          from pathlib import Path
+
+          errors = []
+          for h in Path(".").rglob("*.html"):
+              if ".git" in h.parts:
+                  continue
+              txt = h.read_text(encoding="utf-8")
+              if re.search(r'\bon(click|load|error|change|submit)=', txt, re.I):
+                  errors.append(f"Inline event handler found in {h}")
+
+          for py in Path("scripts").glob("*.py"):
+              txt = py.read_text(encoding="utf-8")
+              if re.search(r'shell\s*=\s*True|pickle\.|yaml\.load\(|exec\(|eval\(', txt):
+                  errors.append(f"Unsafe Python sink in {py}")
+              if re.search(r'(api_key|token|secret|password)\s*=\s*["\'][A-Za-z0-9_\-]{12,}["\']', txt, re.I):
+                  errors.append(f"Possible hardcoded secret in {py}")
+
+          js = Path("assets/js/app.js").read_text(encoding="utf-8")
+          if re.search(r'\b(eval|Function|document\.write)\b', js):
+              errors.append("Unsafe JS sink found in assets/js/app.js")
+
+          for p in Path(".").rglob("*"):
+              if ".git" in p.parts:
+                  continue
+              if p.name.startswith(".env") or p.suffix in (".pem", ".key", ".p12"):
+                  errors.append(f"Sensitive file tracked in repo: {p}")
+
+          if errors:
+              for e in errors:
+                  print("::error::" + e)
+              raise SystemExit(1)
+          print("Static security hygiene checks PASSED.")
+          EOF
+
+      - name: Verify SQLite online backup & restore integrity
+        run: python3 scripts/backup_and_verify.py
+
+  uptime_check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify live production endpoints
+        run: |
+          for url in \
+            "https://futbol-libre-live.github.io/" \
+            "https://futbol-libre-live.github.io/deportes/" \
+            "https://futbol-libre-live.github.io/ligas/premier-league/" \
+            "https://futbol-libre-live.github.io/data/matches.json" \
+            "https://futbol-libre-live.github.io/data/health.json" \
+            "https://futbol-libre-live.github.io/sitemap.xml"; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" "$url")
+            echo "$code $url"
+            test "$code" -eq 200
+          done
+          code404=$(curl -sS -o /dev/null -w "%{http_code}" "https://futbol-libre-live.github.io/uptime-404-check/")
+          echo "$code404 (expected 404)"
+          test "$code404" -eq 404
