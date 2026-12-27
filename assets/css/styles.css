@@ -223,9 +223,16 @@ select {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 22px;
-  font-size: 14px;
+  gap: 16px;
+  font-size: 13.5px;
   font-weight: 600;
+}
+
+.main-nav a svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  opacity: 0.9;
 }
 
 /* Material 3 Inline Icons */
@@ -1351,7 +1358,7 @@ select {
 }
 
 /* Responsive */
-@media (max-width: 1024px) {
+@media (max-width: 1080px) {
   .wrap {
     padding: 0 18px;
   }
