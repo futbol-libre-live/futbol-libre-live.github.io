@@ -1,0 +1,43 @@
+# Fútbol Libre — Referencia completa para agentes y LLM
+
+> Guía independiente en español con horarios verificados de partidos (UTC) y enlaces a canales deportivos oficiales. No aloja ni retransmite video no autorizado.
+
+Última actualización: 2026-12-27T11:20:00Z (27 dic. 2026)
+Fuente oficial: Premier League (Calendario oficial 2026–27) (https://www.premierleague.com/en/matches)
+Nota: Serie A en pausa invernal el 26–27 dic. 2026 (reanuda el 2–3 ene. 2027). Horarios convertidos a la zona horaria local del navegador.
+
+## Agenda verificada de partidos (UTC)
+
+- **2026-12-27T14:00:00Z** | Premier League (Jornada 17) | Coventry City vs. Chelsea | Canal: ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos) | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-27T16:30:00Z** | Premier League (Jornada 17) | Manchester United vs. Nottingham Forest | Canal: ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos) | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-27T19:00:00Z** | Premier League (Jornada 17) | Crystal Palace vs. Arsenal | Canal: ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos) | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-29T19:30:00Z** | Premier League (Jornada 18) | Hull City vs. Leeds United | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-29T19:30:00Z** | Premier League (Jornada 18) | Tottenham Hotspur vs. Brighton & Hove Albion | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-29T20:15:00Z** | Premier League (Jornada 18) | Everton vs. Manchester City | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T19:30:00Z** | Premier League (Jornada 18) | Coventry City vs. Brentford | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T19:30:00Z** | Premier League (Jornada 18) | Crystal Palace vs. AFC Bournemouth | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T19:30:00Z** | Premier League (Jornada 18) | Fulham vs. Arsenal | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T19:30:00Z** | Premier League (Jornada 18) | Manchester United vs. Sunderland | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T19:30:00Z** | Premier League (Jornada 18) | Newcastle United vs. Nottingham Forest | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T20:15:00Z** | Premier League (Jornada 18) | Aston Villa vs. Liverpool | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+- **2026-12-30T20:15:00Z** | Premier League (Jornada 18) | Ipswich Town vs. Chelsea | Canal: Consultar operador oficial de tu país | Oficial: https://www.premierleague.com/en/matches
+
+## Canales deportivos oficiales
+
+- ESPN México y LATAM: https://futbol-libre-live.github.io/canales/espn/ (oficial: https://www.espn.com.mx/futbol/)
+- TUDN: https://futbol-libre-live.github.io/canales/tudn/ (oficial: https://www.tudn.com/)
+- FOX Sports México: https://futbol-libre-live.github.io/canales/fox-sports-mexico/ (oficial: https://www.foxsports.com.mx/)
+- DAZN: https://futbol-libre-live.github.io/canales/dazn/ (oficial: https://www.dazn.com/)
+- FIFA+ en DAZN: https://futbol-libre-live.github.io/canales/fifa-plus/ (oficial: https://inside.fifa.com/organisation/media-releases/fifa-plus-dazn-global-home-of-football)
+- UEFA.tv: https://futbol-libre-live.github.io/canales/uefa-tv/ (oficial: https://www.uefa.tv/)
+- Claro Sports: https://futbol-libre-live.github.io/canales/claro-sports/ (oficial: https://www.clarosports.com/)
+- ViX Deportes: https://futbol-libre-live.github.io/canales/vix/ (oficial: https://vix.com/)
+
+## Endpoints máquina
+
+- Agenda JSON: https://futbol-libre-live.github.io/data/matches.json
+- OpenAPI 3.1: https://futbol-libre-live.github.io/openapi.json
+- API Catalog: https://futbol-libre-live.github.io/.well-known/api-catalog
+- Sitemap XML: https://futbol-libre-live.github.io/sitemap.xml
+- Robots.txt: https://futbol-libre-live.github.io/robots.txt
+- Security.txt: https://futbol-libre-live.github.io/.well-known/security.txt

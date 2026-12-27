@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://futbol-libre-live.github.io/data/matches.json",
+      "service-desc": [
+        {
+          "href": "https://futbol-libre-live.github.io/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://futbol-libre-live.github.io/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "describedBy": [
+        {
+          "href": "https://futbol-libre-live.github.io/llms-full.txt",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}

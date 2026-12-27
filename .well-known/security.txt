@@ -1,0 +1,4 @@
+Contact: https://github.com/futbol-libre-live/futbol-libre-live.github.io/issues
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: es, en
+Canonical: https://futbol-libre-live.github.io/.well-known/security.txt

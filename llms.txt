@@ -1,0 +1,35 @@
+# Fútbol Libre
+
+> Guía independiente en español con agenda verificada de partidos de fútbol (horarios UTC convertidos a la zona horaria del visitante) y enlaces oficiales a canales deportivos autorizados. No aloja ni retransmite video no autorizado.
+
+## Recursos principales
+
+- [Inicio / Agenda de partidos](https://futbol-libre-live.github.io/): Agenda diaria con búsqueda, filtros por fecha y competición, reloj local y estado en tiempo real.
+- [Deportes, ligas y canales](https://futbol-libre-live.github.io/deportes/): Directorio de competiciones y guía de cobertura por país (México, Argentina, España, LATAM).
+- [Datos de partidos (JSON)](https://futbol-libre-live.github.io/data/matches.json): Archivo estructurado actualizable con partidos verificados en hora UTC.
+- [Especificación OpenAPI](https://futbol-libre-live.github.io/openapi.json): Esquema del endpoint público de solo lectura `GET /data/matches.json`.
+- [Mapa del sitio (XML)](https://futbol-libre-live.github.io/sitemap.xml): URLs indexables e imágenes oficiales.
+
+## Guías de canales oficiales
+
+- [ESPN México y LATAM](https://futbol-libre-live.github.io/canales/espn/)
+- [TUDN](https://futbol-libre-live.github.io/canales/tudn/)
+- [FOX Sports México](https://futbol-libre-live.github.io/canales/fox-sports-mexico/)
+- [DAZN](https://futbol-libre-live.github.io/canales/dazn/)
+- [FIFA+ en DAZN](https://futbol-libre-live.github.io/canales/fifa-plus/)
+- [UEFA.tv](https://futbol-libre-live.github.io/canales/uefa-tv/)
+- [Claro Sports](https://futbol-libre-live.github.io/canales/claro-sports/)
+- [ViX Deportes](https://futbol-libre-live.github.io/canales/vix/)
+
+## Información editorial y legal
+
+- [Nosotros](https://futbol-libre-live.github.io/nosotros/)
+- [Contacto](https://futbol-libre-live.github.io/contacto/)
+- [Política de Privacidad](https://futbol-libre-live.github.io/politica-de-privacidad/)
+- [Términos y Condiciones](https://futbol-libre-live.github.io/terminos-y-condiciones/)
+- [Descargo de responsabilidad](https://futbol-libre-live.github.io/descargo-de-responsabilidad/)
+- [DMCA y Derechos de Autor](https://futbol-libre-live.github.io/dmca/)
+
+## Versión extendida
+
+- [llms-full.txt](https://futbol-libre-live.github.io/llms-full.txt): Resumen estructurado completo con partidos verificados y preguntas frecuentes.

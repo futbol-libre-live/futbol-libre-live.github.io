@@ -1,0 +1,16 @@
+{
+  "name": "Fútbol Libre — Agenda de Partidos y Canales Oficiales",
+  "short_name": "Fútbol Libre",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e6b3c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Fútbol Libre — Agenda Pública de Partidos",
+    "version": "1.0.0",
+    "description": "Endpoint estático de solo lectura con la programación verificada de partidos en UTC y enlaces oficiales."
+  },
+  "servers": [
+    {
+      "url": "https://futbol-libre-live.github.io"
+    }
+  ],
+  "paths": {
+    "/data/matches.json": {
+      "get": {
+        "operationId": "getMatchesSchedule",
+        "summary": "Obtener agenda verificada de partidos",
+        "responses": {
+          "200": {
+            "description": "Objeto JSON con metadatos de verificación y arreglo de partidos.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["updatedAt", "verifiedDateLabel", "sourceUrl", "matches"],
+                  "properties": {
+                    "updatedAt": { "type": "string", "format": "date-time" },
+                    "verifiedDateLabel": { "type": "string" },
+                    "sourceName": { "type": "string" },
+                    "sourceUrl": { "type": "string", "format": "uri" },
+                    "notes": { "type": "string" },
+                    "matches": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": ["id", "kickoffUtc", "competition", "home", "away", "officialUrl"],
+                        "properties": {
+                          "id": { "type": "string" },
+                          "kickoffUtc": { "type": "string", "format": "date-time" },
+                          "competition": { "type": "string" },
+                          "round": { "type": "string" },
+                          "home": { "type": "string" },
+                          "away": { "type": "string" },
+                          "officialUrl": { "type": "string", "format": "uri" },
+                          "channelHint": { "type": "string" },
+                          "embedUrl": { "type": ["string", "null"], "format": "uri" },
+                          "watchUrl": { "type": "string", "format": "uri" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
