@@ -44,7 +44,7 @@ body {
     linear-gradient(to bottom, rgba(14, 107, 60, 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
   color: var(--ink);
-  font: 400 20px/1.6 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font: 400 22px/1.6 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   text-rendering: optimizeLegibility;
 }
 
@@ -963,9 +963,9 @@ select {
 
 .channel-card p {
   margin: 0;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--muted);
-  line-height: 1.45;
+  line-height: 1.5;
   flex: 1;
 }
 
@@ -1051,7 +1051,7 @@ select {
 
 .faq-list summary {
   cursor: pointer;
-  font-size: 14.5px;
+  font-size: 16.5px;
   font-weight: 700;
   color: var(--ink);
   list-style-position: outside;
@@ -1059,7 +1059,7 @@ select {
 
 .faq-list p {
   margin: 8px 0 2px;
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--muted);
   max-width: 780px;
 }
@@ -1149,7 +1149,7 @@ select {
 }
 
 .footer-col a {
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: #b7c3bd;
   text-decoration: none;
   transition: color 0.15s ease;
@@ -1260,7 +1260,7 @@ select {
 
 .editorial-card p {
   margin: 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--ink-secondary);
   line-height: 1.6;
 }
@@ -1459,7 +1459,7 @@ select {
 
 @media (max-width: 640px) {
   body {
-    font-size: 16.5px;
+    font-size: 18.5px;
   }
 
   .wrap {
