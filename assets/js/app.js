@@ -361,8 +361,8 @@
               ${m.status.sub ? `<span class="countdown-label">${escapeHtml(m.status.sub)}</span>` : ''}
             </div>
             <div class="match-actions">
-              <button type="button" class="btn btn-outline match-watch-btn" data-match-id="${escapeHtml(m.id)}"><svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm-2 14.5v-9l6 4.5-6 4.5Z"/></svg>Opciones</button>
-              <a class="btn" href="${escapeHtml(m.safeOfficialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Oficial <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7ZM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7Z"/></svg></a>
+              <button type="button" class="btn btn-outline match-watch-btn" data-match-id="${escapeHtml(m.id)}"><svg fill="currentColor" width="16" height="16" class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm-2 14.5v-9l6 4.5-6 4.5Z"/></svg>Opciones</button>
+              <a class="btn" href="${escapeHtml(m.safeOfficialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Oficial <svg fill="currentColor" width="16" height="16" class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7ZM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7Z"/></svg></a>
             </div>
           </article>`;
       }
@@ -445,7 +445,7 @@
         }
         ${guideBtn}<a class="btn${canEmbed ? ' btn-outline' : ''}" href="${escapeHtml(
       safeLink
-    )}" target="_blank" rel="nofollow noopener noreferrer">Abrir en sitio oficial <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7ZM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7Z"/></svg></a>
+    )}" target="_blank" rel="nofollow noopener noreferrer">Abrir en sitio oficial <svg fill="currentColor" width="16" height="16" class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7ZM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7Z"/></svg></a>
       </div>`;
 
     const loadBtn = document.getElementById('load-embed-btn');
