@@ -362,7 +362,7 @@
             </div>
             <div class="match-actions">
               <button type="button" class="btn btn-outline match-watch-btn" data-match-id="${escapeHtml(m.id)}">Opciones</button>
-              <a class="btn" href="${escapeHtml(m.safeOfficialUrl)}" target="_blank" rel="noopener noreferrer">Oficial ↗</a>
+              <a class="btn" href="${escapeHtml(m.safeOfficialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Oficial ↗</a>
             </div>
           </article>`;
       }
@@ -445,7 +445,7 @@
         }
         ${guideBtn}<a class="btn${canEmbed ? ' btn-outline' : ''}" href="${escapeHtml(
       safeLink
-    )}" target="_blank" rel="noopener noreferrer">Abrir en sitio oficial ↗</a>
+    )}" target="_blank" rel="nofollow noopener noreferrer">Abrir en sitio oficial ↗</a>
       </div>`;
 
     const loadBtn = document.getElementById('load-embed-btn');
@@ -555,7 +555,7 @@
         if (payload.notes && dom.sourceNote) {
           dom.sourceNote.innerHTML =
             `Actualizado el ${escapeHtml(payload.verifiedDateLabel || '27 dic. 2026')} · ${escapeHtml(payload.notes)} ` +
-            `<a href="${escapeHtml(safeHttpsUrl(payload.sourceUrl) || 'https://www.premierleague.com/en/matches')}" target="_blank" rel="noopener noreferrer">${escapeHtml(payload.sourceName || 'Fuente oficial')}</a>.`;
+            `<a href="${escapeHtml(safeHttpsUrl(payload.sourceUrl) || 'https://www.premierleague.com/en/matches')}" target="_blank" rel="nofollow noopener noreferrer">${escapeHtml(payload.sourceName || 'Fuente oficial')}</a>.`;
         }
       }
     } catch {
