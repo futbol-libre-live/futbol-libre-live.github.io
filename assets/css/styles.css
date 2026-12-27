@@ -250,17 +250,6 @@ select {
   height: 15px;
 }
 
-.m3-icon-lg {
-  width: 22px;
-  height: 22px;
-}
-
-.icon-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
 .stat-head {
   display: flex;
   align-items: center;
@@ -911,19 +900,6 @@ select {
   gap: 8px;
 }
 
-.channel-mark {
-  height: 54px;
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius-sm);
-  background: var(--surface-alt);
-  display: grid;
-  place-items: center;
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: -0.5px;
-  color: var(--green-dark);
-}
-
 .channel-thumb {
   display: block;
   width: 100%;
@@ -934,15 +910,6 @@ select {
   border: 1px solid var(--line-soft);
   background: var(--surface-alt);
 }
-
-.channel-mark.c-espn { color: #b91c1c; }
-.channel-mark.c-tudn { color: #0e6b3c; }
-.channel-mark.c-fox { color: #163a63; }
-.channel-mark.c-dazn { color: #111815; }
-.channel-mark.c-fifa { color: #075940; }
-.channel-mark.c-uefa { color: #143d73; }
-.channel-mark.c-claro { color: #a1171f; }
-.channel-mark.c-vix { color: #b45309; }
 
 .channel-card-head {
   display: flex;
@@ -1137,7 +1104,8 @@ select {
   flex-shrink: 0;
 }
 
-.footer-col h3 {
+.footer-col h3,
+.footer-col .footer-heading {
   margin: 0 0 12px;
   font-size: 13px;
   font-weight: 700;
