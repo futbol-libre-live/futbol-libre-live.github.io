@@ -1,0 +1,128 @@
+{
+  "checkedAt": "2026-12-27T12:24:11Z",
+  "totalPages": 18,
+  "indexablePages": 11,
+  "sitemapUrls": 11,
+  "schemaCounts": {
+    "BreadcrumbList": 16,
+    "WebPage": 14,
+    "FAQPage": 10,
+    "CollectionPage": 3,
+    "WebSite": 1,
+    "Organization": 1,
+    "ItemList": 1,
+    "SportsEvent": 26
+  },
+  "issueCount": 0,
+  "issues": [],
+  "pages": [
+    {
+      "path": "404.html",
+      "words": 39,
+      "robots": "noindex,follow",
+      "titleLength": 41
+    },
+    {
+      "path": "canales/claro-sports/index.html",
+      "words": 349,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
+      "path": "canales/dazn/index.html",
+      "words": 362,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "canales/espn/index.html",
+      "words": 429,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
+    },
+    {
+      "path": "canales/fifa-plus/index.html",
+      "words": 330,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 50
+    },
+    {
+      "path": "canales/fox-sports-mexico/index.html",
+      "words": 368,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 49
+    },
+    {
+      "path": "canales/tudn/index.html",
+      "words": 383,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "canales/uefa-tv/index.html",
+      "words": 329,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "canales/vix/index.html",
+      "words": 363,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 44
+    },
+    {
+      "path": "contacto/index.html",
+      "words": 95,
+      "robots": "noindex,follow",
+      "titleLength": 23
+    },
+    {
+      "path": "deportes/index.html",
+      "words": 257,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 50
+    },
+    {
+      "path": "descargo-de-responsabilidad/index.html",
+      "words": 126,
+      "robots": "noindex,follow",
+      "titleLength": 42
+    },
+    {
+      "path": "dmca/index.html",
+      "words": 121,
+      "robots": "noindex,follow",
+      "titleLength": 39
+    },
+    {
+      "path": "index.html",
+      "words": 1191,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
+    },
+    {
+      "path": "ligas/premier-league/index.html",
+      "words": 509,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
+    },
+    {
+      "path": "nosotros/index.html",
+      "words": 122,
+      "robots": "noindex,follow",
+      "titleLength": 23
+    },
+    {
+      "path": "politica-de-privacidad/index.html",
+      "words": 127,
+      "robots": "noindex,follow",
+      "titleLength": 37
+    },
+    {
+      "path": "terminos-y-condiciones/index.html",
+      "words": 108,
+      "robots": "noindex,follow",
+      "titleLength": 37
+    }
+  ]
+}
