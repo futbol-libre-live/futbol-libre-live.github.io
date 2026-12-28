@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T02:40:31Z",
+  "checkedAt": "2026-12-28T10:51:41Z",
   "lastSyncStatus": "skipped_no_key",
   "totalFixtures": 13,
   "upcomingFixtures": 10,
@@ -12,6 +12,16 @@
     "pl-2026-mw17-cry-ars"
   ],
   "recentSyncRuns": [
+    {
+      "provider": "api-football",
+      "started_at": "2026-12-28T10:51:41Z",
+      "finished_at": "2026-12-28T10:51:41Z",
+      "status": "skipped_no_key",
+      "requests_used": 0,
+      "fixtures_upserted": 0,
+      "fixtures_changed": 0,
+      "error_message": null
+    },
     {
       "provider": "api-football",
       "started_at": "2026-12-28T02:40:31Z",
