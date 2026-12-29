@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-27T17:37:30Z",
-  "totalPages": 95,
-  "indexablePages": 88,
-  "sitemapUrls": 88,
+  "checkedAt": "2026-12-29T19:52:09Z",
+  "totalPages": 100,
+  "indexablePages": 93,
+  "sitemapUrls": 93,
   "schemaCounts": {
-    "BreadcrumbList": 93,
+    "BreadcrumbList": 98,
     "WebPage": 14,
-    "FAQPage": 86,
+    "FAQPage": 91,
     "CollectionPage": 4,
     "WebSite": 1,
     "Organization": 1,
     "ItemList": 1,
-    "SportsEvent": 165
+    "SportsEvent": 175
   },
   "issueCount": 0,
   "issues": [],
@@ -96,7 +96,7 @@
     },
     {
       "path": "index.html",
-      "words": 2470,
+      "words": 2527,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
@@ -114,463 +114,493 @@
     },
     {
       "path": "partido/ac-milan-vs-fiorentina-2027-01-05/index.html",
-      "words": 313,
+      "words": 315,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 59
     },
     {
       "path": "partido/afc-bournemouth-vs-aston-villa-2027-01-02/index.html",
-      "words": 335,
+      "words": 339,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 52
     },
     {
       "path": "partido/arsenal-vs-brentford-2027-01-05/index.html",
-      "words": 313,
+      "words": 317,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
     {
       "path": "partido/arsenal-vs-ipswich-town-2027-01-02/index.html",
-      "words": 328,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
-    },
-    {
-      "path": "partido/as-monaco-vs-nice-2027-01-02/index.html",
-      "words": 325,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 54
-    },
-    {
-      "path": "partido/as-roma-vs-frosinone-2027-01-02/index.html",
-      "words": 321,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 57
-    },
-    {
-      "path": "partido/aston-villa-vs-leeds-united-2026-12-26/index.html",
-      "words": 320,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 56
-    },
-    {
-      "path": "partido/aston-villa-vs-liverpool-2026-12-30/index.html",
-      "words": 309,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 61
-    },
-    {
-      "path": "partido/atalanta-vs-como-2027-01-06/index.html",
-      "words": 314,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 53
-    },
-    {
-      "path": "partido/bologna-vs-juventus-2027-01-03/index.html",
-      "words": 308,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 56
-    },
-    {
-      "path": "partido/brentford-vs-crystal-palace-2027-01-02/index.html",
-      "words": 329,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 64
-    },
-    {
-      "path": "partido/brest-vs-marseille-2027-01-02/index.html",
-      "words": 318,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 55
-    },
-    {
-      "path": "partido/brighton-y-hove-albion-vs-afc-bournemouth-2027-01-05/index.html",
-      "words": 338,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 63
-    },
-    {
-      "path": "partido/brighton-y-hove-albion-vs-manchester-united-2027-01-02/index.html",
-      "words": 347,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 65
-    },
-    {
-      "path": "partido/cagliari-vs-genoa-2027-01-02/index.html",
-      "words": 316,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 54
-    },
-    {
-      "path": "partido/celta-vigo-vs-deportivo-2027-01-03/index.html",
-      "words": 318,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
-    },
-    {
-      "path": "partido/chelsea-vs-newcastle-united-2027-01-03/index.html",
-      "words": 323,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 64
-    },
-    {
-      "path": "partido/como-vs-lecce-2027-01-03/index.html",
-      "words": 311,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 50
-    },
-    {
-      "path": "partido/coventry-city-vs-brentford-2026-12-30/index.html",
-      "words": 311,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 63
-    },
-    {
-      "path": "partido/coventry-city-vs-chelsea-2026-12-27/index.html",
-      "words": 281,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 53
-    },
-    {
-      "path": "partido/crystal-palace-vs-afc-bournemouth-2026-12-30/index.html",
-      "words": 315,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 55
-    },
-    {
-      "path": "partido/crystal-palace-vs-arsenal-2026-12-27/index.html",
-      "words": 277,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 62
-    },
-    {
-      "path": "partido/crystal-palace-vs-chelsea-2027-01-06/index.html",
-      "words": 325,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 62
-    },
-    {
-      "path": "partido/espanyol-vs-barcelona-2027-01-02/index.html",
-      "words": 319,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 58
-    },
-    {
-      "path": "partido/everton-vs-aston-villa-2027-01-05/index.html",
-      "words": 320,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 59
-    },
-    {
-      "path": "partido/everton-vs-manchester-city-2026-12-29/index.html",
-      "words": 273,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 63
-    },
-    {
-      "path": "partido/everton-vs-sunderland-2026-12-26/index.html",
-      "words": 317,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 50
-    },
-    {
-      "path": "partido/fiorentina-vs-lazio-2027-01-02/index.html",
-      "words": 317,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 56
-    },
-    {
-      "path": "partido/frosinone-vs-bologna-2027-01-06/index.html",
-      "words": 314,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 57
-    },
-    {
-      "path": "partido/fulham-vs-arsenal-2026-12-30/index.html",
-      "words": 303,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 54
-    },
-    {
-      "path": "partido/fulham-vs-brighton-y-hove-albion-2026-12-26/index.html",
-      "words": 334,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 61
-    },
-    {
-      "path": "partido/fulham-vs-tottenham-hotspur-2027-01-06/index.html",
-      "words": 325,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 64
-    },
-    {
-      "path": "partido/genoa-vs-monza-2027-01-05/index.html",
-      "words": 308,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 51
-    },
-    {
-      "path": "partido/hull-city-vs-leeds-united-2026-12-29/index.html",
-      "words": 279,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 62
-    },
-    {
-      "path": "partido/hull-city-vs-liverpool-2026-12-26/index.html",
-      "words": 315,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 51
-    },
-    {
-      "path": "partido/internazionale-vs-sassuolo-2027-01-03/index.html",
-      "words": 311,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 63
-    },
-    {
-      "path": "partido/ipswich-town-vs-brentford-2026-12-26/index.html",
-      "words": 314,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 54
-    },
-    {
-      "path": "partido/ipswich-town-vs-chelsea-2026-12-30/index.html",
-      "words": 309,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
-    },
-    {
-      "path": "partido/ipswich-town-vs-coventry-city-2027-01-06/index.html",
-      "words": 331,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 51
-    },
-    {
-      "path": "partido/juventus-vs-torino-2027-01-06/index.html",
-      "words": 313,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 55
-    },
-    {
-      "path": "partido/lazio-vs-internazionale-2027-01-06/index.html",
-      "words": 312,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
-    },
-    {
-      "path": "partido/le-mans-vs-lyon-2027-01-03/index.html",
-      "words": 319,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 52
-    },
-    {
-      "path": "partido/lecce-vs-parma-2027-01-06/index.html",
-      "words": 314,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 51
-    },
-    {
-      "path": "partido/leeds-united-vs-everton-2027-01-01/index.html",
-      "words": 239,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
-    },
-    {
-      "path": "partido/leeds-united-vs-manchester-city-2027-01-06/index.html",
-      "words": 331,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 53
-    },
-    {
-      "path": "partido/lens-vs-paris-saint-germain-2027-01-03/index.html",
-      "words": 317,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 64
-    },
-    {
-      "path": "partido/levante-vs-valencia-2027-01-02/index.html",
-      "words": 321,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 56
-    },
-    {
-      "path": "partido/lille-vs-strasbourg-2027-01-03/index.html",
-      "words": 316,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 56
-    },
-    {
-      "path": "partido/liverpool-vs-coventry-city-2027-01-02/index.html",
-      "words": 327,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 63
-    },
-    {
-      "path": "partido/lorient-vs-aj-auxerre-2027-01-02/index.html",
-      "words": 328,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 58
-    },
-    {
-      "path": "partido/malaga-vs-elche-2027-01-03/index.html",
-      "words": 312,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 52
-    },
-    {
-      "path": "partido/manchester-city-vs-tottenham-hotspur-2027-01-03/index.html",
-      "words": 328,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 58
-    },
-    {
-      "path": "partido/manchester-united-vs-nottingham-forest-2026-12-27/index.html",
-      "words": 286,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
-    },
-    {
-      "path": "partido/manchester-united-vs-sunderland-2026-12-30/index.html",
-      "words": 309,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 53
-    },
-    {
-      "path": "partido/monza-vs-ac-milan-2027-01-02/index.html",
-      "words": 322,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 54
-    },
-    {
-      "path": "partido/newcastle-united-vs-manchester-city-2026-12-26/index.html",
-      "words": 329,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 64
-    },
-    {
-      "path": "partido/newcastle-united-vs-nottingham-forest-2026-12-30/index.html",
-      "words": 316,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 59
-    },
-    {
-      "path": "partido/nottingham-forest-vs-fulham-2027-01-02/index.html",
-      "words": 329,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 64
-    },
-    {
-      "path": "partido/nottingham-forest-vs-hull-city-2027-01-05/index.html",
-      "words": 326,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 52
-    },
-    {
-      "path": "partido/paris-fc-vs-le-havre-ac-2027-01-03/index.html",
       "words": 332,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 60
     },
     {
-      "path": "partido/parma-vs-napoli-2027-01-03/index.html",
-      "words": 308,
+      "path": "partido/as-monaco-vs-nice-2027-01-02/index.html",
+      "words": 324,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 52
+      "titleLength": 54
     },
     {
-      "path": "partido/racing-santander-vs-athletic-club-2027-01-03/index.html",
-      "words": 326,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 55
-    },
-    {
-      "path": "partido/rayo-vallecano-vs-atletico-madrid-2027-01-02/index.html",
-      "words": 334,
-      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 55
-    },
-    {
-      "path": "partido/real-betis-vs-alaves-2027-01-04/index.html",
-      "words": 238,
+      "path": "partido/as-roma-vs-frosinone-2027-01-02/index.html",
+      "words": 323,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
     {
-      "path": "partido/real-madrid-vs-getafe-2027-01-03/index.html",
-      "words": 322,
+      "path": "partido/aston-villa-vs-leeds-united-2026-12-26/index.html",
+      "words": 324,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 58
+      "titleLength": 56
     },
     {
-      "path": "partido/real-sociedad-vs-osasuna-2027-01-02/index.html",
-      "words": 326,
+      "path": "partido/aston-villa-vs-liverpool-2026-12-30/index.html",
+      "words": 313,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 61
     },
     {
-      "path": "partido/sunderland-vs-hull-city-2027-01-02/index.html",
-      "words": 329,
+      "path": "partido/atalanta-vs-como-2027-01-06/index.html",
+      "words": 316,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
+      "titleLength": 53
     },
     {
-      "path": "partido/sunderland-vs-liverpool-2027-01-05/index.html",
-      "words": 314,
+      "path": "partido/bologna-vs-juventus-2027-01-03/index.html",
+      "words": 310,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
+      "titleLength": 56
     },
     {
-      "path": "partido/torino-vs-venezia-2027-01-02/index.html",
+      "path": "partido/borussia-dortmund-vs-mainz-2027-01-08/index.html",
+      "words": 254,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
+    },
+    {
+      "path": "partido/brentford-vs-crystal-palace-2027-01-02/index.html",
+      "words": 333,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
+    },
+    {
+      "path": "partido/brest-vs-marseille-2027-01-02/index.html",
+      "words": 317,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
+      "path": "partido/brighton-y-hove-albion-vs-afc-bournemouth-2027-01-05/index.html",
+      "words": 342,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
+    },
+    {
+      "path": "partido/brighton-y-hove-albion-vs-manchester-united-2027-01-02/index.html",
+      "words": 351,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 65
+    },
+    {
+      "path": "partido/cagliari-vs-genoa-2027-01-02/index.html",
       "words": 318,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 54
     },
     {
-      "path": "partido/tottenham-hotspur-vs-afc-bournemouth-2026-12-26/index.html",
-      "words": 321,
+      "path": "partido/celta-vigo-vs-deportivo-2027-01-03/index.html",
+      "words": 322,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 65
+      "titleLength": 60
     },
     {
-      "path": "partido/tottenham-hotspur-vs-brighton-y-hove-albion-2026-12-29/index.html",
-      "words": 291,
+      "path": "partido/chelsea-vs-newcastle-united-2027-01-03/index.html",
+      "words": 327,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 65
+      "titleLength": 64
     },
     {
-      "path": "partido/toulouse-vs-angers-2027-01-02/index.html",
+      "path": "partido/como-vs-lecce-2027-01-03/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 50
+    },
+    {
+      "path": "partido/coventry-city-vs-brentford-2026-12-30/index.html",
+      "words": 315,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
+    },
+    {
+      "path": "partido/coventry-city-vs-chelsea-2026-12-27/index.html",
+      "words": 277,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
+    },
+    {
+      "path": "partido/crystal-palace-vs-afc-bournemouth-2026-12-30/index.html",
       "words": 319,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 55
     },
     {
-      "path": "partido/troyes-vs-stade-rennais-2027-01-02/index.html",
-      "words": 325,
+      "path": "partido/crystal-palace-vs-arsenal-2026-12-27/index.html",
+      "words": 275,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
+      "titleLength": 54
     },
     {
-      "path": "partido/udinese-vs-atalanta-2027-01-03/index.html",
-      "words": 311,
+      "path": "partido/crystal-palace-vs-chelsea-2027-01-06/index.html",
+      "words": 329,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 62
+    },
+    {
+      "path": "partido/elche-vs-getafe-2027-01-08/index.html",
+      "words": 253,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
+      "path": "partido/espanyol-vs-barcelona-2027-01-02/index.html",
+      "words": 323,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 58
+    },
+    {
+      "path": "partido/everton-vs-aston-villa-2027-01-05/index.html",
+      "words": 324,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 59
+    },
+    {
+      "path": "partido/everton-vs-manchester-city-2026-12-29/index.html",
+      "words": 277,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
+    },
+    {
+      "path": "partido/everton-vs-sunderland-2026-12-26/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 50
+    },
+    {
+      "path": "partido/fiorentina-vs-lazio-2027-01-02/index.html",
+      "words": 319,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 56
     },
     {
-      "path": "partido/venezia-vs-as-roma-2027-01-05/index.html",
+      "path": "partido/frosinone-vs-bologna-2027-01-06/index.html",
+      "words": 316,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
+    },
+    {
+      "path": "partido/fulham-vs-arsenal-2026-12-30/index.html",
+      "words": 307,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 54
+    },
+    {
+      "path": "partido/fulham-vs-brighton-y-hove-albion-2026-12-26/index.html",
+      "words": 330,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 61
+    },
+    {
+      "path": "partido/fulham-vs-tottenham-hotspur-2027-01-06/index.html",
+      "words": 329,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
+    },
+    {
+      "path": "partido/genoa-vs-monza-2027-01-05/index.html",
+      "words": 310,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "partido/hull-city-vs-leeds-united-2026-12-29/index.html",
+      "words": 289,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 62
+    },
+    {
+      "path": "partido/hull-city-vs-liverpool-2026-12-26/index.html",
+      "words": 319,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "partido/internazionale-vs-sassuolo-2027-01-03/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
+    },
+    {
+      "path": "partido/ipswich-town-vs-brentford-2026-12-26/index.html",
+      "words": 318,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 54
+    },
+    {
+      "path": "partido/ipswich-town-vs-chelsea-2026-12-30/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/ipswich-town-vs-coventry-city-2027-01-06/index.html",
+      "words": 335,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "partido/juventus-vs-torino-2027-01-06/index.html",
       "words": 315,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 55
     },
     {
-      "path": "partido/villarreal-vs-sevilla-2027-01-03/index.html",
+      "path": "partido/lazio-vs-internazionale-2027-01-06/index.html",
+      "words": 314,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/le-mans-vs-lyon-2027-01-03/index.html",
       "words": 318,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
+      "path": "partido/lecce-vs-parma-2027-01-06/index.html",
+      "words": 316,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 51
+    },
+    {
+      "path": "partido/leeds-united-vs-everton-2027-01-01/index.html",
+      "words": 243,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/leeds-united-vs-manchester-city-2027-01-06/index.html",
+      "words": 335,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
+    },
+    {
+      "path": "partido/lens-vs-paris-saint-germain-2027-01-03/index.html",
+      "words": 316,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
+    },
+    {
+      "path": "partido/levante-vs-valencia-2027-01-02/index.html",
+      "words": 325,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 56
+    },
+    {
+      "path": "partido/lille-vs-strasbourg-2027-01-03/index.html",
+      "words": 315,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 56
+    },
+    {
+      "path": "partido/liverpool-vs-coventry-city-2027-01-02/index.html",
+      "words": 331,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
+    },
+    {
+      "path": "partido/lorient-vs-aj-auxerre-2027-01-02/index.html",
+      "words": 327,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 58
+    },
+    {
+      "path": "partido/malaga-vs-elche-2027-01-03/index.html",
+      "words": 316,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
+      "path": "partido/manchester-city-vs-tottenham-hotspur-2027-01-03/index.html",
+      "words": 332,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 58
+    },
+    {
+      "path": "partido/manchester-united-vs-newcastle-united-2027-01-07/index.html",
+      "words": 277,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 59
+    },
+    {
+      "path": "partido/manchester-united-vs-nottingham-forest-2026-12-27/index.html",
+      "words": 281,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 50
+    },
+    {
+      "path": "partido/manchester-united-vs-sunderland-2026-12-30/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
+    },
+    {
+      "path": "partido/monza-vs-ac-milan-2027-01-02/index.html",
+      "words": 324,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 54
+    },
+    {
+      "path": "partido/napoli-vs-cagliari-2027-01-07/index.html",
+      "words": 259,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
+      "path": "partido/newcastle-united-vs-manchester-city-2026-12-26/index.html",
+      "words": 325,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
+    },
+    {
+      "path": "partido/newcastle-united-vs-nottingham-forest-2026-12-30/index.html",
+      "words": 320,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 59
+    },
+    {
+      "path": "partido/nottingham-forest-vs-fulham-2027-01-02/index.html",
+      "words": 333,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
+    },
+    {
+      "path": "partido/nottingham-forest-vs-hull-city-2027-01-05/index.html",
+      "words": 330,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
+      "path": "partido/paris-fc-vs-le-havre-ac-2027-01-03/index.html",
+      "words": 331,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/parma-vs-napoli-2027-01-03/index.html",
+      "words": 310,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
+      "path": "partido/racing-santander-vs-athletic-club-2027-01-03/index.html",
+      "words": 330,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
+      "path": "partido/rayo-vallecano-vs-atletico-madrid-2027-01-02/index.html",
+      "words": 338,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
+      "path": "partido/real-betis-vs-alaves-2027-01-04/index.html",
+      "words": 242,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
+    },
+    {
+      "path": "partido/real-madrid-vs-getafe-2027-01-03/index.html",
+      "words": 326,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 58
+    },
+    {
+      "path": "partido/real-sociedad-vs-osasuna-2027-01-02/index.html",
+      "words": 330,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 61
+    },
+    {
+      "path": "partido/sassuolo-vs-udinese-2027-01-07/index.html",
+      "words": 257,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 56
+    },
+    {
+      "path": "partido/sunderland-vs-hull-city-2027-01-02/index.html",
+      "words": 333,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/sunderland-vs-liverpool-2027-01-05/index.html",
+      "words": 318,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/torino-vs-venezia-2027-01-02/index.html",
+      "words": 320,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 54
+    },
+    {
+      "path": "partido/tottenham-hotspur-vs-afc-bournemouth-2026-12-26/index.html",
+      "words": 325,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 65
+    },
+    {
+      "path": "partido/tottenham-hotspur-vs-brighton-y-hove-albion-2026-12-29/index.html",
+      "words": 301,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 65
+    },
+    {
+      "path": "partido/toulouse-vs-angers-2027-01-02/index.html",
+      "words": 318,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
+      "path": "partido/troyes-vs-stade-rennais-2027-01-02/index.html",
+      "words": 324,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/udinese-vs-atalanta-2027-01-03/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 56
+    },
+    {
+      "path": "partido/venezia-vs-as-roma-2027-01-05/index.html",
+      "words": 317,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
+      "path": "partido/villarreal-vs-sevilla-2027-01-03/index.html",
+      "words": 322,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 58
     },
     {
       "path": "partidos/index.html",
-      "words": 859,
+      "words": 919,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 61
     },

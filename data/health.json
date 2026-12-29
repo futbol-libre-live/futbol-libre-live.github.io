@@ -1,17 +1,23 @@
 {
-  "checkedAt": "2026-12-27T16:22:38Z",
+  "checkedAt": "2026-12-29T19:52:07Z",
   "lastSyncStatus": "ok",
-  "totalFixtures": 76,
-  "upcomingFixtures": 68,
+  "totalFixtures": 81,
+  "upcomingFixtures": 71,
   "overriddenFixtures": 0,
   "duplicateGroups": [],
   "missingRequiredFields": [],
-  "outdatedUnsettledFixtures": [
-    "pl-2026-mw17-cov-che",
-    "pl-2026-mw17-mun-nfo",
-    "pl-2026-mw17-cry-ars"
-  ],
+  "outdatedUnsettledFixtures": [],
   "recentSyncRuns": [
+    {
+      "provider": "espn",
+      "started_at": "2026-12-29T19:51:47Z",
+      "finished_at": "2026-12-29T19:52:07Z",
+      "status": "ok",
+      "requests_used": 24,
+      "fixtures_upserted": 81,
+      "fixtures_changed": 12,
+      "error_message": null
+    },
     {
       "provider": "espn",
       "started_at": "2026-12-27T16:22:10Z",
@@ -24,48 +30,8 @@
     },
     {
       "provider": "api-football",
-      "started_at": "2026-12-29T12:00:00Z",
-      "finished_at": "2026-12-29T12:00:00Z",
-      "status": "skipped_no_key",
-      "requests_used": 0,
-      "fixtures_upserted": 0,
-      "fixtures_changed": 0,
-      "error_message": null
-    },
-    {
-      "provider": "api-football",
-      "started_at": "2026-12-29T03:53:56Z",
-      "finished_at": "2026-12-29T03:53:56Z",
-      "status": "skipped_no_key",
-      "requests_used": 0,
-      "fixtures_upserted": 0,
-      "fixtures_changed": 0,
-      "error_message": null
-    },
-    {
-      "provider": "api-football",
-      "started_at": "2026-12-28T21:21:59Z",
-      "finished_at": "2026-12-28T21:21:59Z",
-      "status": "skipped_no_key",
-      "requests_used": 0,
-      "fixtures_upserted": 0,
-      "fixtures_changed": 0,
-      "error_message": null
-    },
-    {
-      "provider": "api-football",
-      "started_at": "2026-12-28T10:51:41Z",
-      "finished_at": "2026-12-28T10:51:41Z",
-      "status": "skipped_no_key",
-      "requests_used": 0,
-      "fixtures_upserted": 0,
-      "fixtures_changed": 0,
-      "error_message": null
-    },
-    {
-      "provider": "api-football",
-      "started_at": "2026-12-28T02:40:31Z",
-      "finished_at": "2026-12-28T02:40:31Z",
+      "started_at": "2026-12-27T12:22:40Z",
+      "finished_at": "2026-12-27T12:22:40Z",
       "status": "skipped_no_key",
       "requests_used": 0,
       "fixtures_upserted": 0,
