@@ -42,7 +42,7 @@ def main() -> int:
     for p in sorted(ROOT.rglob("*.html")):
         if ".git" in p.parts:
             continue
-        rel = str(p.relative_to(ROOT))
+        rel = p.relative_to(ROOT).as_posix()
         is_404 = rel == "404.html"
         soup = BeautifulSoup(p.read_text(encoding="utf-8"), "html.parser")
 

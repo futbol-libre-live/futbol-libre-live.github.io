@@ -23,6 +23,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import espn_source  # noqa: E402  (free, keyless fixtures source)
+
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "football.db"
 SCHEMA_PATH = ROOT / "scripts" / "schema.sql"
@@ -31,6 +34,8 @@ OVERRIDES_PATH = ROOT / "data" / "overrides.json"
 MATCHES_OUT = ROOT / "data" / "matches.json"
 HEALTH_OUT = ROOT / "data" / "health.json"
 CACHE_DIR = ROOT / ".cache" / "api"
+EXPORT_DAYS_BACK = 3
+EXPORT_DAYS_AHEAD = 10
 
 STATUS_LABELS: dict[str, str] = {
     "TBD": "Por confirmar",
@@ -388,6 +393,82 @@ def upsert_api_fixture(
     return True, changed
 
 
+def upsert_espn_fixture(conn: sqlite3.Connection, comp: dict[str, Any], fx: dict[str, Any], now: str) -> tuple[bool, int]:
+    """Same storage rules as API-Football: overrides win, every tracked change is logged."""
+    fid = f"espn-{fx['providerId']}"
+    code, label = normalize_status(fx["statusCode"])
+    existing = conn.execute("SELECT * FROM fixtures WHERE id = ?", (fid,)).fetchone()
+    if existing and existing["is_overridden"]:
+        return False, 0
+    changed = 0
+    if existing:
+        for col, new_val in {"kickoff_utc": fx["kickoffUtc"], "status_code": code,
+                             "home_score": fx["homeScore"], "away_score": fx["awayScore"]}.items():
+            if str(existing[col]) != str(new_val):
+                conn.execute(
+                    "INSERT INTO fixture_changes (fixture_id, field_name, old_value, new_value, changed_at) VALUES (?, ?, ?, ?, ?)",
+                    (fid, col, None if existing[col] is None else str(existing[col]), None if new_val is None else str(new_val), now),
+                )
+                changed += 1
+    conn.execute(
+        """
+        INSERT INTO fixtures (
+          id, provider, provider_id, competition_id, competition, round, kickoff_utc,
+          home_team, away_team, status_code, status_label, elapsed_min,
+          home_score, away_score, home_pen_score, away_pen_score,
+          venue, channel_hint, official_url, watch_url,
+          source_name, source_url, first_seen_at, last_synced_at
+        ) VALUES (?, 'espn', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(id) DO UPDATE SET
+          round = COALESCE(excluded.round, fixtures.round),
+          kickoff_utc = excluded.kickoff_utc,
+          home_team = excluded.home_team,
+          away_team = excluded.away_team,
+          status_code = excluded.status_code,
+          status_label = excluded.status_label,
+          elapsed_min = excluded.elapsed_min,
+          home_score = excluded.home_score,
+          away_score = excluded.away_score,
+          home_pen_score = excluded.home_pen_score,
+          away_pen_score = excluded.away_pen_score,
+          venue = COALESCE(excluded.venue, fixtures.venue),
+          channel_hint = excluded.channel_hint,
+          official_url = excluded.official_url,
+          watch_url = excluded.watch_url,
+          source_name = excluded.source_name,
+          last_synced_at = excluded.last_synced_at
+        WHERE fixtures.is_overridden = 0
+        """,
+        (
+            fid, fx["providerId"], comp["id"], comp["name"], fx.get("round"), fx["kickoffUtc"],
+            fx["home"], fx["away"], code, label, fx.get("elapsed"),
+            fx["homeScore"], fx["awayScore"], fx.get("homePenScore"), fx.get("awayPenScore"),
+            fx.get("venue"), comp["defaultChannel"], comp["officialUrl"], comp["officialUrl"],
+            espn_source.SOURCE_NAME, espn_source.SOURCE_URL, now, now,
+        ),
+    )
+    return True, changed
+
+
+def drop_superseded_rows(conn: sqlite3.Connection) -> int:
+    """Remove old hand-entered rows once a live provider row exists for the same match (keeps overrides)."""
+    cur = conn.execute(
+        """
+        DELETE FROM fixtures
+        WHERE provider = 'manual-verified' AND is_overridden = 0
+          AND EXISTS (
+            SELECT 1 FROM fixtures p
+            WHERE p.provider IN ('espn', 'api-football')
+              AND p.competition_id = fixtures.competition_id
+              AND lower(p.home_team) = lower(fixtures.home_team)
+              AND lower(p.away_team) = lower(fixtures.away_team)
+              AND substr(p.kickoff_utc, 1, 10) = substr(fixtures.kickoff_utc, 1, 10)
+          )
+        """
+    )
+    return cur.rowcount
+
+
 def build_health_report(conn: sqlite3.Connection, sync_status: str, now_iso: str) -> dict[str, Any]:
     rows = conn.execute("SELECT * FROM fixtures").fetchall()
     now = datetime.now(timezone.utc)
@@ -437,12 +518,15 @@ def build_health_report(conn: sqlite3.Connection, sync_status: str, now_iso: str
 
 
 def export_matches_json(conn: sqlite3.Connection, now_iso: str) -> None:
+    d0, d1 = espn_source.iter_window(EXPORT_DAYS_BACK, EXPORT_DAYS_AHEAD)
     rows = conn.execute(
-        "SELECT * FROM fixtures ORDER BY kickoff_utc ASC, competition ASC, home_team ASC"
+        "SELECT * FROM fixtures WHERE substr(kickoff_utc, 1, 10) BETWEEN ? AND ? "
+        "ORDER BY kickoff_utc ASC, competition ASC, home_team ASC",
+        (d0.isoformat(), d1.isoformat()),
     ).fetchall()
 
     sources = sorted({r["source_name"] for r in rows})
-    source_name = sources[0] if len(sources) == 1 else "Fuentes oficiales y API-Football v3"
+    source_name = sources[0] if len(sources) == 1 else "ESPN, API-Football y calendarios oficiales"
     source_url = rows[0]["source_url"] if rows else "https://www.premierleague.com/en/matches"
 
     matches = []
@@ -503,6 +587,7 @@ def main() -> int:
     changed_total = 0
     errors: list[str] = []
     status = "skipped_no_key"
+    provider_used = cfg["provider"]
 
     if api_key:
         status = "ok"
@@ -556,7 +641,39 @@ def main() -> int:
         # Re-apply admin overrides so human corrections always take precedence
         sync_admin_overrides(conn)
     else:
-        print("INFO: FOOTBALL_API_KEY not set. Preserving last verified snapshot in SQLite and data/matches.json.")
+        free = cfg.get("freeSource", {})
+        status = "ok"
+        provider_used = "espn"
+        d0, d1 = espn_source.iter_window(int(free.get("daysBack", 3)), int(free.get("daysAhead", 10)))
+        print(f"INFO: FOOTBALL_API_KEY not set. Using free ESPN public scoreboard ({d0} .. {d1}).")
+        for comp in cfg["competitions"]:
+            if not comp.get("enabled", True) or not comp.get("espnSlug"):
+                continue
+            try:
+                fixtures, used = espn_source.fetch_league(
+                    comp["espnSlug"], d0, d1,
+                    ttl=int(free.get("cacheTtlSeconds", 600)),
+                    min_delay=float(free.get("minDelaySeconds", 0.6)),
+                    retries=int(free.get("maxRetries", 3)),
+                )
+                requests_used += used
+                for fx in fixtures:
+                    did, c = upsert_espn_fixture(conn, comp, fx, started)
+                    upserted += int(did)
+                    changed_total += c
+                conn.commit()
+                print(f"  {comp['name']}: {len(fixtures)} fixtures")
+            except Exception as exc:
+                errors.append(f"{comp['id']}: {exc}")
+                status = "partial"
+        if upserted == 0:
+            status = "failed"
+        else:
+            removed = drop_superseded_rows(conn)
+            if removed:
+                print(f"  replaced {removed} hand-entered rows with live ESPN rows")
+        sync_admin_overrides(conn)
+        conn.commit()
 
     finished = utc_now_iso()
     conn.execute(
@@ -565,7 +682,7 @@ def main() -> int:
         VALUES (?, ?, ?, ?, ?, ?, ?, ?)
         """,
         (
-            cfg["provider"],
+            provider_used,
             started,
             finished,
             status,

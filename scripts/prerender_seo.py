@@ -15,7 +15,11 @@ import json
 import re
 from collections import defaultdict
 from datetime import datetime, timezone
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from generate_match_pages import match_path  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://futbol-libre-live.github.io"
@@ -86,7 +90,7 @@ def render_matches_html(matches: list[dict]) -> str:
                 f'<div class="match-info">'
                 f'<div class="match-meta"><span class="comp-tag">{html.escape(m["competition"])}</span>'
                 f'{round_span}</div>'
-                f'<div class="match-teams">{html.escape(m["home"])}{score_txt}{html.escape(m["away"])}</div>'
+                f'<div class="match-teams"><a class="match-page-link" href="{html.escape(match_path(m))}">{html.escape(m["home"])}{score_txt}{html.escape(m["away"])}</a></div>'
                 f'<div class="match-channel-hint">{html.escape(m.get("channelHint", ""))}</div>'
                 f'</div>'
                 f'<div class="status-col"><span class="status-badge">{html.escape(status_lbl)}</span></div>'

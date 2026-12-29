@@ -1558,3 +1558,12 @@ select {
     scroll-behavior: auto;
   }
 }
+
+.match-page-link { color: inherit; text-decoration: none; }
+.match-page-link:hover, .match-page-link:focus-visible { color: var(--green-dark); text-decoration: underline; }
+.match-links { list-style: none; margin: 0; padding: 4px 18px 10px; font-size: 15px; }
+.match-links li { padding: 9px 0; border-bottom: 1px solid var(--line-soft); }
+.match-links li:last-child { border-bottom: 0; }
+.match-links a { font-weight: 600; color: var(--ink, inherit); text-decoration: none; }
+.match-links a:hover { color: var(--green-dark); text-decoration: underline; }
+.match-links span { color: var(--ink-secondary); font-size: 13px; }

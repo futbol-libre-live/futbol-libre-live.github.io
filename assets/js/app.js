@@ -271,6 +271,7 @@
           tabLabel: rel ? `${rel} · ${fmtShortDate.format(d)}` : fmtWeekdayShort.format(d),
           status: getMatchStatus(m),
           scoreText: formatVerifiedScore(m),
+          safePagePath: /^\/partido\/[a-z0-9-]+\/$/.test(m.pagePath || '') ? m.pagePath : null,
           safeOfficialUrl: safeHttpsUrl(m.officialUrl) || '#',
           safeWatchUrl: safeHttpsUrl(m.watchUrl || m.officialUrl) || '#',
           safeEmbedUrl: m.allowEmbed ? safeHttpsUrl(m.embedUrl) : null
@@ -394,7 +395,7 @@
                 <span class="comp-tag">${escapeHtml(m.competition)}</span>
                 ${m.round ? `<span>· ${escapeHtml(m.round)}</span>` : ''}
               </div>
-              <div class="match-teams">${escapeHtml(m.home)}${m.scoreText ? ` <strong>${escapeHtml(m.scoreText.trim())}</strong> ` : ' — '}${escapeHtml(m.away)}</div>
+              <div class="match-teams">${m.safePagePath ? `<a class="match-page-link" href="${escapeHtml(m.safePagePath)}">` : ''}${escapeHtml(m.home)}${m.scoreText ? ` <strong>${escapeHtml(m.scoreText.trim())}</strong> ` : ' — '}${escapeHtml(m.away)}${m.safePagePath ? '</a>' : ''}</div>
               <div class="match-channel-hint">${escapeHtml(m.channelHint)}</div>
             </div>
             <div class="status-col">

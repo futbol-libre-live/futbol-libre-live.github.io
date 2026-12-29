@@ -17,7 +17,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://www.premierleague.com/en/matches",
-      "defaultChannel": "ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)"
+      "defaultChannel": "ESPN / Disney+ (LATAM) · FOX Sports (MX según derechos)",
+      "espnSlug": "eng.1"
     },
     {
       "id": "laliga",
@@ -27,7 +28,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://www.laliga.com/",
-      "defaultChannel": "SKY Sports / Izzi (MX) · ESPN / DAZN (según país)"
+      "defaultChannel": "SKY Sports / Izzi (MX) · ESPN / DAZN (según país)",
+      "espnSlug": "esp.1"
     },
     {
       "id": "bundesliga",
@@ -37,7 +39,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://www.bundesliga.com/",
-      "defaultChannel": "SKY Sports (MX) · ESPN / Disney+ (LATAM)"
+      "defaultChannel": "SKY Sports (MX) · ESPN / Disney+ (LATAM)",
+      "espnSlug": "ger.1"
     },
     {
       "id": "serie-a",
@@ -47,7 +50,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://www.legaseriea.it/",
-      "defaultChannel": "ESPN / Disney+ (LATAM según derechos)"
+      "defaultChannel": "ESPN / Disney+ (LATAM según derechos)",
+      "espnSlug": "ita.1"
     },
     {
       "id": "ligue-1",
@@ -57,7 +61,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://www.ligue1.com/",
-      "defaultChannel": "ESPN / Caliente TV (según derechos)"
+      "defaultChannel": "ESPN / Caliente TV (según derechos)",
+      "espnSlug": "fra.1"
     },
     {
       "id": "champions-league",
@@ -67,7 +72,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://es.uefa.com/uefachampionsleague/",
-      "defaultChannel": "TNT Sports / Max (MX) · ESPN / Disney+ (LATAM)"
+      "defaultChannel": "TNT Sports / Max (MX) · ESPN / Disney+ (LATAM)",
+      "espnSlug": "uefa.champions"
     },
     {
       "id": "liga-mx",
@@ -77,7 +83,8 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://ligamx.net/",
-      "defaultChannel": "TUDN / ViX / FOX Sports MX / ESPN (según club)"
+      "defaultChannel": "TUDN / ViX / FOX Sports MX / ESPN (según club)",
+      "espnSlug": "mex.1"
     },
     {
       "id": "copa-libertadores",
@@ -87,7 +94,61 @@
       "season": 2026,
       "enabled": true,
       "officialUrl": "https://www.conmebol.com/",
-      "defaultChannel": "ESPN / Disney+ (LATAM según derechos)"
+      "defaultChannel": "ESPN / Disney+ (LATAM según derechos)",
+      "espnSlug": "conmebol.libertadores"
+    },
+    {
+      "id": "europa-league",
+      "providerId": 3,
+      "name": "Europa League",
+      "country": "Europa",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.uefa.com/uefaeuropaleague/",
+      "defaultChannel": "ESPN / Disney+ (LATAM) · Movistar+ (España)",
+      "espnSlug": "uefa.europa"
+    },
+    {
+      "id": "liga-argentina",
+      "providerId": 128,
+      "name": "Liga Profesional Argentina",
+      "country": "Argentina",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.ligaprofesional.ar/",
+      "defaultChannel": "ESPN Premium / TNT Sports (Argentina)",
+      "espnSlug": "arg.1"
+    },
+    {
+      "id": "mls",
+      "providerId": 253,
+      "name": "MLS",
+      "country": "Estados Unidos",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.mlssoccer.com/schedule/",
+      "defaultChannel": "MLS Season Pass en Apple TV",
+      "espnSlug": "usa.1"
+    },
+    {
+      "id": "brasileirao",
+      "providerId": 71,
+      "name": "Brasileirão",
+      "country": "Brasil",
+      "season": 2026,
+      "enabled": true,
+      "officialUrl": "https://www.cbf.com.br/",
+      "defaultChannel": "Globo / Premiere (Brasil) · ESPN (según país)",
+      "espnSlug": "bra.1"
     }
-  ]
+  ],
+  "freeSource": {
+    "provider": "espn",
+    "baseUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer",
+    "daysBack": 3,
+    "daysAhead": 10,
+    "cacheTtlSeconds": 600,
+    "minDelaySeconds": 0.6,
+    "maxRetries": 3
+  }
 }

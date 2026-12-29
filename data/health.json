@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-29T12:00:00Z",
-  "lastSyncStatus": "skipped_no_key",
-  "totalFixtures": 13,
-  "upcomingFixtures": 10,
+  "checkedAt": "2026-12-27T16:22:38Z",
+  "lastSyncStatus": "ok",
+  "totalFixtures": 76,
+  "upcomingFixtures": 68,
   "overriddenFixtures": 0,
   "duplicateGroups": [],
   "missingRequiredFields": [],
@@ -12,6 +12,16 @@
     "pl-2026-mw17-cry-ars"
   ],
   "recentSyncRuns": [
+    {
+      "provider": "espn",
+      "started_at": "2026-12-27T16:22:10Z",
+      "finished_at": "2026-12-27T16:22:38Z",
+      "status": "ok",
+      "requests_used": 16,
+      "fixtures_upserted": 76,
+      "fixtures_changed": 0,
+      "error_message": null
+    },
     {
       "provider": "api-football",
       "started_at": "2026-12-29T12:00:00Z",
