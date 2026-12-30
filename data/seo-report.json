@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T16:25:02Z",
+  "checkedAt": "2026-12-30T22:19:25Z",
   "totalPages": 116,
   "indexablePages": 109,
   "sitemapUrls": 109,
@@ -96,7 +96,7 @@
     },
     {
       "path": "index.html",
-      "words": 2670,
+      "words": 2684,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
@@ -162,9 +162,9 @@
     },
     {
       "path": "partido/aston-villa-vs-liverpool-2026-12-30/index.html",
-      "words": 313,
+      "words": 315,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 61
+      "titleLength": 53
     },
     {
       "path": "partido/atalanta-vs-como-2027-01-06/index.html",
@@ -270,9 +270,9 @@
     },
     {
       "path": "partido/coventry-city-vs-brentford-2026-12-30/index.html",
-      "words": 315,
+      "words": 317,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 63
+      "titleLength": 55
     },
     {
       "path": "partido/coventry-city-vs-chelsea-2026-12-27/index.html",
@@ -282,9 +282,9 @@
     },
     {
       "path": "partido/crystal-palace-vs-afc-bournemouth-2026-12-30/index.html",
-      "words": 319,
+      "words": 321,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 55
+      "titleLength": 62
     },
     {
       "path": "partido/crystal-palace-vs-arsenal-2026-12-27/index.html",
@@ -366,9 +366,9 @@
     },
     {
       "path": "partido/fulham-vs-arsenal-2026-12-30/index.html",
-      "words": 307,
+      "words": 309,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 54
+      "titleLength": 46
     },
     {
       "path": "partido/fulham-vs-brighton-y-hove-albion-2026-12-26/index.html",
@@ -414,9 +414,9 @@
     },
     {
       "path": "partido/ipswich-town-vs-chelsea-2026-12-30/index.html",
-      "words": 313,
+      "words": 315,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
+      "titleLength": 52
     },
     {
       "path": "partido/ipswich-town-vs-coventry-city-2027-01-06/index.html",
@@ -516,9 +516,9 @@
     },
     {
       "path": "partido/manchester-united-vs-sunderland-2026-12-30/index.html",
-      "words": 313,
+      "words": 315,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 53
+      "titleLength": 60
     },
     {
       "path": "partido/monza-vs-ac-milan-2027-01-02/index.html",
@@ -546,9 +546,9 @@
     },
     {
       "path": "partido/newcastle-united-vs-nottingham-forest-2026-12-30/index.html",
-      "words": 320,
+      "words": 322,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 59
+      "titleLength": 49
     },
     {
       "path": "partido/nottingham-forest-vs-fulham-2027-01-02/index.html",
