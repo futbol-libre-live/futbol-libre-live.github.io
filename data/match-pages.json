@@ -31,6 +31,14 @@
     "path": "/partido/internazionale-vs-sassuolo-2027-01-03/",
     "updated": "2026-12-29T19:52:07Z"
   },
+  "espn-401874794": {
+    "away": "Frosinone",
+    "competition": "Serie A",
+    "home": "Monza",
+    "kickoffUtc": "2027-01-09T14:00:00Z",
+    "path": "/partido/monza-vs-frosinone-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
   "espn-401874830": {
     "away": "Lecce",
     "competition": "Serie A",
@@ -54,6 +62,14 @@
     "kickoffUtc": "2027-01-02T19:45:00Z",
     "path": "/partido/monza-vs-ac-milan-2027-01-02/",
     "updated": "2026-12-29T19:52:07Z"
+  },
+  "espn-401874997": {
+    "away": "Genoa",
+    "competition": "Serie A",
+    "home": "Bologna",
+    "kickoffUtc": "2027-01-09T19:45:00Z",
+    "path": "/partido/bologna-vs-genoa-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
   },
   "espn-401874999": {
     "away": "Udinese",
@@ -142,6 +158,14 @@
     "kickoffUtc": "2027-01-06T14:00:00Z",
     "path": "/partido/frosinone-vs-bologna-2027-01-06/",
     "updated": "2026-12-29T19:52:07Z"
+  },
+  "espn-401875089": {
+    "away": "AC Milan",
+    "competition": "Serie A",
+    "home": "AS Roma",
+    "kickoffUtc": "2027-01-09T17:00:00Z",
+    "path": "/partido/as-roma-vs-ac-milan-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
   },
   "espn-401875099": {
     "away": "AS Roma",
@@ -461,7 +485,7 @@
     "home": "Tottenham Hotspur",
     "kickoffUtc": "2026-12-29T19:30:00Z",
     "path": "/partido/tottenham-hotspur-vs-brighton-y-hove-albion-2026-12-29/",
-    "updated": "2026-12-29T19:52:07Z"
+    "updated": "2026-12-30T01:12:34Z"
   },
   "espn-401879187": {
     "away": "Nottingham Forest",
@@ -493,7 +517,7 @@
     "home": "Hull City",
     "kickoffUtc": "2026-12-29T19:30:00Z",
     "path": "/partido/hull-city-vs-leeds-united-2026-12-29/",
-    "updated": "2026-12-29T19:52:07Z"
+    "updated": "2026-12-30T01:12:34Z"
   },
   "espn-401879191": {
     "away": "Arsenal",
@@ -509,7 +533,7 @@
     "home": "Everton",
     "kickoffUtc": "2026-12-29T20:15:00Z",
     "path": "/partido/everton-vs-manchester-city-2026-12-29/",
-    "updated": "2026-12-29T19:52:07Z"
+    "updated": "2026-12-30T01:12:34Z"
   },
   "espn-401879193": {
     "away": "AFC Bournemouth",
@@ -551,6 +575,14 @@
     "path": "/partido/everton-vs-sunderland-2026-12-26/",
     "updated": "2026-12-29T19:52:07Z"
   },
+  "espn-401882739": {
+    "away": "Levante",
+    "competition": "LaLiga",
+    "home": "Real Madrid",
+    "kickoffUtc": "2027-01-09T20:00:00Z",
+    "path": "/partido/real-madrid-vs-levante-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
   "espn-401882742": {
     "away": "Getafe",
     "competition": "LaLiga",
@@ -558,6 +590,22 @@
     "kickoffUtc": "2027-01-08T20:00:00Z",
     "path": "/partido/elche-vs-getafe-2027-01-08/",
     "updated": "2026-12-29T19:52:07Z"
+  },
+  "espn-401882743": {
+    "away": "Rayo Vallecano",
+    "competition": "LaLiga",
+    "home": "Deportivo",
+    "kickoffUtc": "2027-01-09T15:15:00Z",
+    "path": "/partido/deportivo-vs-rayo-vallecano-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401882744": {
+    "away": "Racing Santander",
+    "competition": "LaLiga",
+    "home": "Atlético Madrid",
+    "kickoffUtc": "2027-01-09T13:00:00Z",
+    "path": "/partido/atletico-madrid-vs-racing-santander-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
   },
   "espn-401882747": {
     "away": "Sevilla",
@@ -639,6 +687,54 @@
     "path": "/partido/real-betis-vs-alaves-2027-01-04/",
     "updated": "2026-12-29T19:52:07Z"
   },
+  "espn-401884683": {
+    "away": "RB Leipzig",
+    "competition": "Bundesliga",
+    "home": "SC Paderborn 07",
+    "kickoffUtc": "2027-01-09T14:30:00Z",
+    "path": "/partido/sc-paderborn-07-vs-rb-leipzig-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401884685": {
+    "away": "SC Freiburg",
+    "competition": "Bundesliga",
+    "home": "FC Cologne",
+    "kickoffUtc": "2027-01-09T14:30:00Z",
+    "path": "/partido/fc-cologne-vs-sc-freiburg-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401884687": {
+    "away": "Bayern Munich",
+    "competition": "Bundesliga",
+    "home": "Borussia Mönchengladbach",
+    "kickoffUtc": "2027-01-09T17:30:00Z",
+    "path": "/partido/borussia-monchengladbach-vs-bayern-munich-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401884688": {
+    "away": "Schalke 04",
+    "competition": "Bundesliga",
+    "home": "Eintracht Frankfurt",
+    "kickoffUtc": "2027-01-09T14:30:00Z",
+    "path": "/partido/eintracht-frankfurt-vs-schalke-04-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401884689": {
+    "away": "SV Elversberg",
+    "competition": "Bundesliga",
+    "home": "TSG Hoffenheim",
+    "kickoffUtc": "2027-01-09T14:30:00Z",
+    "path": "/partido/tsg-hoffenheim-vs-sv-elversberg-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401884690": {
+    "away": "FC Augsburg",
+    "competition": "Bundesliga",
+    "home": "VfB Stuttgart",
+    "kickoffUtc": "2027-01-09T14:30:00Z",
+    "path": "/partido/vfb-stuttgart-vs-fc-augsburg-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
   "espn-401884691": {
     "away": "Mainz",
     "competition": "Bundesliga",
@@ -646,5 +742,37 @@
     "kickoffUtc": "2027-01-08T19:30:00Z",
     "path": "/partido/borussia-dortmund-vs-mainz-2027-01-08/",
     "updated": "2026-12-29T19:52:07Z"
+  },
+  "espn-401943976": {
+    "away": "León",
+    "competition": "Liga MX",
+    "home": "Atlas",
+    "kickoffUtc": "2027-01-09T03:00:00Z",
+    "path": "/partido/atlas-vs-leon-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401944065": {
+    "away": "Cruz Azul",
+    "competition": "Liga MX",
+    "home": "FC Juárez",
+    "kickoffUtc": "2027-01-09T03:00:00Z",
+    "path": "/partido/fc-juarez-vs-cruz-azul-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401944068": {
+    "away": "Pumas UNAM",
+    "competition": "Liga MX",
+    "home": "Atlético de San Luis",
+    "kickoffUtc": "2027-01-09T23:00:00Z",
+    "path": "/partido/atletico-de-san-luis-vs-pumas-unam-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
+  },
+  "espn-401944096": {
+    "away": "Querétaro",
+    "competition": "Liga MX",
+    "home": "Atlante",
+    "kickoffUtc": "2027-01-09T01:00:00Z",
+    "path": "/partido/atlante-vs-queretaro-2027-01-09/",
+    "updated": "2026-12-30T01:12:34Z"
   }
 }
