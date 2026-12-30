@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T01:12:34Z",
+  "checkedAt": "2026-12-30T08:17:41Z",
   "lastSyncStatus": "ok",
   "totalFixtures": 97,
   "upcomingFixtures": 84,
@@ -8,6 +8,16 @@
   "missingRequiredFields": [],
   "outdatedUnsettledFixtures": [],
   "recentSyncRuns": [
+    {
+      "provider": "espn",
+      "started_at": "2026-12-30T08:17:22Z",
+      "finished_at": "2026-12-30T08:17:41Z",
+      "status": "ok",
+      "requests_used": 24,
+      "fixtures_upserted": 90,
+      "fixtures_changed": 0,
+      "error_message": null
+    },
     {
       "provider": "espn",
       "started_at": "2026-12-30T01:12:15Z",
