@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-30T22:19:25Z",
-  "totalPages": 116,
-  "indexablePages": 109,
-  "sitemapUrls": 109,
+  "checkedAt": "2026-12-31T02:55:22Z",
+  "totalPages": 131,
+  "indexablePages": 124,
+  "sitemapUrls": 124,
   "schemaCounts": {
-    "BreadcrumbList": 114,
+    "BreadcrumbList": 129,
     "WebPage": 14,
-    "FAQPage": 107,
+    "FAQPage": 122,
     "CollectionPage": 4,
     "WebSite": 1,
     "Organization": 1,
     "ItemList": 1,
-    "SportsEvent": 200
+    "SportsEvent": 227
   },
   "issueCount": 0,
   "issues": [],
@@ -96,7 +96,7 @@
     },
     {
       "path": "index.html",
-      "words": 2684,
+      "words": 2889,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
@@ -123,6 +123,18 @@
       "words": 339,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 52
+    },
+    {
+      "path": "partido/alaves-vs-real-sociedad-2027-01-10/index.html",
+      "words": 325,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
+    },
+    {
+      "path": "partido/america-vs-necaxa-2027-01-10/index.html",
+      "words": 340,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 54
     },
     {
       "path": "partido/arsenal-vs-brentford-2027-01-05/index.html",
@@ -171,6 +183,12 @@
       "words": 316,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 53
+    },
+    {
+      "path": "partido/athletic-club-vs-villarreal-2027-01-10/index.html",
+      "words": 326,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
     },
     {
       "path": "partido/atlante-vs-queretaro-2027-01-09/index.html",
@@ -263,6 +281,12 @@
       "titleLength": 64
     },
     {
+      "path": "partido/como-vs-lazio-2027-01-10/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 50
+    },
+    {
       "path": "partido/como-vs-lecce-2027-01-03/index.html",
       "words": 313,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -323,6 +347,12 @@
       "titleLength": 58
     },
     {
+      "path": "partido/espanyol-vs-real-betis-2027-01-10/index.html",
+      "words": 326,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 59
+    },
+    {
       "path": "partido/everton-vs-aston-villa-2027-01-05/index.html",
       "words": 324,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -359,6 +389,12 @@
       "titleLength": 56
     },
     {
+      "path": "partido/fiorentina-vs-lecce-2027-01-10/index.html",
+      "words": 314,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 56
+    },
+    {
       "path": "partido/frosinone-vs-bologna-2027-01-06/index.html",
       "words": 316,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -389,6 +425,12 @@
       "titleLength": 51
     },
     {
+      "path": "partido/hamburg-sv-vs-bayer-leverkusen-2027-01-10/index.html",
+      "words": 327,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 52
+    },
+    {
       "path": "partido/hull-city-vs-leeds-united-2026-12-29/index.html",
       "words": 285,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -399,6 +441,12 @@
       "words": 319,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 51
+    },
+    {
+      "path": "partido/internazionale-vs-juventus-2027-01-10/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 63
     },
     {
       "path": "partido/internazionale-vs-sassuolo-2027-01-03/index.html",
@@ -563,6 +611,12 @@
       "titleLength": 52
     },
     {
+      "path": "partido/osasuna-vs-barcelona-2027-01-10/index.html",
+      "words": 319,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
+    },
+    {
       "path": "partido/paris-fc-vs-le-havre-ac-2027-01-03/index.html",
       "words": 331,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -573,6 +627,12 @@
       "words": 310,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 52
+    },
+    {
+      "path": "partido/parma-vs-venezia-2027-01-10/index.html",
+      "words": 313,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
     },
     {
       "path": "partido/racing-santander-vs-athletic-club-2027-01-03/index.html",
@@ -635,6 +695,24 @@
       "titleLength": 60
     },
     {
+      "path": "partido/tigres-uanl-vs-santos-2027-01-10/index.html",
+      "words": 346,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 58
+    },
+    {
+      "path": "partido/tijuana-vs-guadalajara-2027-01-10/index.html",
+      "words": 334,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 59
+    },
+    {
+      "path": "partido/torino-vs-atalanta-2027-01-10/index.html",
+      "words": 315,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
       "path": "partido/torino-vs-venezia-2027-01-02/index.html",
       "words": 320,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -677,6 +755,12 @@
       "titleLength": 56
     },
     {
+      "path": "partido/valencia-vs-malaga-2027-01-10/index.html",
+      "words": 319,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 55
+    },
+    {
       "path": "partido/venezia-vs-as-roma-2027-01-05/index.html",
       "words": 317,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -695,8 +779,14 @@
       "titleLength": 58
     },
     {
+      "path": "partido/werder-bremen-vs-1-fc-union-berlin-2027-01-10/index.html",
+      "words": 338,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
+    },
+    {
       "path": "partidos/index.html",
-      "words": 1079,
+      "words": 1224,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 61
     },
