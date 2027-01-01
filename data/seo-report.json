@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-31T23:49:44Z",
-  "totalPages": 131,
-  "indexablePages": 124,
-  "sitemapUrls": 124,
+  "checkedAt": "2027-01-01T05:25:28Z",
+  "totalPages": 136,
+  "indexablePages": 129,
+  "sitemapUrls": 129,
   "schemaCounts": {
-    "BreadcrumbList": 129,
+    "BreadcrumbList": 134,
     "WebPage": 14,
-    "FAQPage": 122,
+    "FAQPage": 127,
     "CollectionPage": 4,
     "WebSite": 1,
     "Organization": 1,
     "ItemList": 1,
-    "SportsEvent": 227
+    "SportsEvent": 237
   },
   "issueCount": 0,
   "issues": [],
@@ -96,7 +96,7 @@
     },
     {
       "path": "index.html",
-      "words": 2889,
+      "words": 2987,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
@@ -267,6 +267,12 @@
       "words": 318,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 54
+    },
+    {
+      "path": "partido/cagliari-vs-sassuolo-2027-01-11/index.html",
+      "words": 273,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
     },
     {
       "path": "partido/celta-vigo-vs-deportivo-2027-01-03/index.html",
@@ -617,6 +623,12 @@
       "titleLength": 57
     },
     {
+      "path": "partido/pachuca-vs-monterrey-2027-01-11/index.html",
+      "words": 300,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 57
+    },
+    {
       "path": "partido/paris-fc-vs-le-havre-ac-2027-01-03/index.html",
       "words": 331,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -683,6 +695,12 @@
       "titleLength": 51
     },
     {
+      "path": "partido/sevilla-vs-celta-vigo-2027-01-11/index.html",
+      "words": 288,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 58
+    },
+    {
       "path": "partido/sunderland-vs-hull-city-2027-01-02/index.html",
       "words": 333,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -705,6 +723,12 @@
       "words": 334,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 59
+    },
+    {
+      "path": "partido/toluca-vs-puebla-2027-01-11/index.html",
+      "words": 302,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
     },
     {
       "path": "partido/torino-vs-atalanta-2027-01-10/index.html",
@@ -755,6 +779,12 @@
       "titleLength": 56
     },
     {
+      "path": "partido/udinese-vs-napoli-2027-01-11/index.html",
+      "words": 273,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 54
+    },
+    {
       "path": "partido/valencia-vs-malaga-2027-01-10/index.html",
       "words": 319,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -786,7 +816,7 @@
     },
     {
       "path": "partidos/index.html",
-      "words": 1224,
+      "words": 1276,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 61
     },
