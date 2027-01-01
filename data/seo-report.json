@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T13:53:15Z",
+  "checkedAt": "2027-01-01T21:10:23Z",
   "totalPages": 136,
   "indexablePages": 129,
   "sitemapUrls": 129,
@@ -96,7 +96,7 @@
     },
     {
       "path": "index.html",
-      "words": 2987,
+      "words": 2991,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
@@ -504,7 +504,7 @@
     },
     {
       "path": "partido/leeds-united-vs-everton-2027-01-01/index.html",
-      "words": 243,
+      "words": 249,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 60
     },
