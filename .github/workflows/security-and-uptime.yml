@@ -59,7 +59,7 @@ jobs:
         run: python3 scripts/backup_and_verify.py --keep 5
 
       - name: Upload backup artifact (30-day off-site retention)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sqlite-backup-${{ github.run_id }}
           path: .cache/backups/football-*
