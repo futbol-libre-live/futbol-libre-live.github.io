@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2027-01-01T21:10:23Z",
-  "totalPages": 136,
-  "indexablePages": 129,
-  "sitemapUrls": 129,
+  "checkedAt": "2027-01-02T02:08:11Z",
+  "totalPages": 140,
+  "indexablePages": 133,
+  "sitemapUrls": 133,
   "schemaCounts": {
-    "BreadcrumbList": 134,
+    "BreadcrumbList": 138,
     "WebPage": 14,
-    "FAQPage": 127,
+    "FAQPage": 131,
     "CollectionPage": 4,
     "WebSite": 1,
     "Organization": 1,
     "ItemList": 1,
-    "SportsEvent": 237
+    "SportsEvent": 242
   },
   "issueCount": 0,
   "issues": [],
@@ -96,7 +96,7 @@
     },
     {
       "path": "index.html",
-      "words": 2991,
+      "words": 2990,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 57
     },
@@ -377,6 +377,18 @@
       "titleLength": 50
     },
     {
+      "path": "partido/fc-augsburg-vs-borussia-monchengladbach-2027-01-12/index.html",
+      "words": 281,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 61
+    },
+    {
+      "path": "partido/fc-cologne-vs-borussia-dortmund-2027-01-12/index.html",
+      "words": 280,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 53
+    },
+    {
       "path": "partido/fc-cologne-vs-sc-freiburg-2027-01-09/index.html",
       "words": 330,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
@@ -504,9 +516,9 @@
     },
     {
       "path": "partido/leeds-united-vs-everton-2027-01-01/index.html",
-      "words": 249,
+      "words": 245,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
-      "titleLength": 60
+      "titleLength": 52
     },
     {
       "path": "partido/leeds-united-vs-manchester-city-2027-01-06/index.html",
@@ -543,6 +555,12 @@
       "words": 327,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 58
+    },
+    {
+      "path": "partido/mainz-vs-tsg-hoffenheim-2027-01-12/index.html",
+      "words": 275,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 60
     },
     {
       "path": "partido/malaga-vs-elche-2027-01-03/index.html",
@@ -657,6 +675,12 @@
       "words": 338,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 55
+    },
+    {
+      "path": "partido/rb-leipzig-vs-vfb-stuttgart-2027-01-12/index.html",
+      "words": 282,
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "titleLength": 64
     },
     {
       "path": "partido/real-betis-vs-alaves-2027-01-04/index.html",
@@ -816,7 +840,7 @@
     },
     {
       "path": "partidos/index.html",
-      "words": 1276,
+      "words": 1322,
       "robots": "index,follow,max-image-preview:large,max-snippet:-1",
       "titleLength": 61
     },

@@ -509,7 +509,7 @@
     "home": "Leeds United",
     "kickoffUtc": "2027-01-01T20:00:00Z",
     "path": "/partido/leeds-united-vs-everton-2027-01-01/",
-    "updated": "2027-01-01T21:10:20Z"
+    "updated": "2027-01-02T02:08:07Z"
   },
   "espn-401879183": {
     "away": "Newcastle United",
@@ -790,6 +790,38 @@
     "kickoffUtc": "2027-01-04T20:00:00Z",
     "path": "/partido/real-betis-vs-alaves-2027-01-04/",
     "updated": "2026-12-29T19:52:07Z"
+  },
+  "espn-401884676": {
+    "away": "Borussia Dortmund",
+    "competition": "Bundesliga",
+    "home": "FC Cologne",
+    "kickoffUtc": "2027-01-12T19:30:00Z",
+    "path": "/partido/fc-cologne-vs-borussia-dortmund-2027-01-12/",
+    "updated": "2027-01-02T02:08:07Z"
+  },
+  "espn-401884678": {
+    "away": "TSG Hoffenheim",
+    "competition": "Bundesliga",
+    "home": "Mainz",
+    "kickoffUtc": "2027-01-12T19:30:00Z",
+    "path": "/partido/mainz-vs-tsg-hoffenheim-2027-01-12/",
+    "updated": "2027-01-02T02:08:07Z"
+  },
+  "espn-401884679": {
+    "away": "Borussia Mönchengladbach",
+    "competition": "Bundesliga",
+    "home": "FC Augsburg",
+    "kickoffUtc": "2027-01-12T19:30:00Z",
+    "path": "/partido/fc-augsburg-vs-borussia-monchengladbach-2027-01-12/",
+    "updated": "2027-01-02T02:08:07Z"
+  },
+  "espn-401884681": {
+    "away": "VfB Stuttgart",
+    "competition": "Bundesliga",
+    "home": "RB Leipzig",
+    "kickoffUtc": "2027-01-12T17:30:00Z",
+    "path": "/partido/rb-leipzig-vs-vfb-stuttgart-2027-01-12/",
+    "updated": "2027-01-02T02:08:07Z"
   },
   "espn-401884683": {
     "away": "RB Leipzig",

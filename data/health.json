@@ -1,13 +1,23 @@
 {
-  "checkedAt": "2027-01-01T21:10:20Z",
+  "checkedAt": "2027-01-02T02:08:07Z",
   "lastSyncStatus": "ok",
-  "totalFixtures": 117,
-  "upcomingFixtures": 97,
+  "totalFixtures": 121,
+  "upcomingFixtures": 100,
   "overriddenFixtures": 0,
   "duplicateGroups": [],
   "missingRequiredFields": [],
   "outdatedUnsettledFixtures": [],
   "recentSyncRuns": [
+    {
+      "provider": "espn",
+      "started_at": "2027-01-02T02:07:48Z",
+      "finished_at": "2027-01-02T02:08:07Z",
+      "status": "ok",
+      "requests_used": 24,
+      "fixtures_upserted": 108,
+      "fixtures_changed": 2,
+      "error_message": null
+    },
     {
       "provider": "espn",
       "started_at": "2027-01-01T21:10:01Z",
@@ -42,16 +52,6 @@
       "provider": "espn",
       "started_at": "2026-12-31T23:49:23Z",
       "finished_at": "2026-12-31T23:49:40Z",
-      "status": "ok",
-      "requests_used": 24,
-      "fixtures_upserted": 102,
-      "fixtures_changed": 0,
-      "error_message": null
-    },
-    {
-      "provider": "espn",
-      "started_at": "2026-12-31T18:00:22Z",
-      "finished_at": "2026-12-31T18:00:41Z",
       "status": "ok",
       "requests_used": 24,
       "fixtures_upserted": 102,
